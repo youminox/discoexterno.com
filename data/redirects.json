@@ -1,0 +1,692 @@
+[
+  {
+    "source": "/hola-hablamos/",
+    "destination": "/sobre-nosotros/",
+    "reason": "Consolidar página personal a Sobre Nosotros y Metodología E-E-A-T"
+  },
+  {
+    "source": "/pc/como-evitar-que-se-dane-un-disco-duro-externo/",
+    "destination": "/pc/donde-guardar-un-disco-duro-externo/",
+    "reason": "Canibalización GSC cómo cuidar disco duro externo (252 imp.)"
+  },
+  {
+    "source": "/pc/como-funciona-el-disco-duro-de-una-computadora/",
+    "destination": "/formateo-y-soluciones/funcion-disco-duro-computadora/",
+    "reason": "Canibalización GSC 3.373 imp. pos. 73.2 fusionada en guía maestra"
+  },
+  {
+    "source": "/pc/como-funciona-un-disco-duro-externo/",
+    "destination": "/hdd-externos/que-es-un-disco-duro-externo-para-que-sirve/",
+    "reason": "Fusión funcionamiento disco externo"
+  },
+  {
+    "source": "/pc/como-hacer-funcionar-un-disco-duro-externo/",
+    "destination": "/formateo-y-soluciones/como-inicializar-disco-duro-externo/",
+    "reason": "Fusión puesta en marcha disco nuevo"
+  },
+  {
+    "source": "/pc/como-saber-si-mi-disco-duro-externo-ya-no-sirve/",
+    "destination": "/formateo-y-soluciones/sintomas-disco-duro-externo-danado/",
+    "reason": "Consolidar diagnóstico de fallos y S.M.A.R.T."
+  },
+  {
+    "source": "/pc/como-se-expulsa-un-disco-duro-externo/",
+    "destination": "/formateo-y-soluciones/como-expulsar-disco-duro-externo-seguro/",
+    "reason": "Migrar a hub Formateo y Soluciones con slug limpio"
+  },
+  {
+    "source": "/pc/como-se-inicia-un-disco-duro-externo/",
+    "destination": "/formateo-y-soluciones/como-inicializar-disco-duro-externo/",
+    "reason": "Migrar guía GPT/MBR inicialización a hub Formateo y Soluciones"
+  },
+  {
+    "source": "/pc/como-se-llama-el-cable-de-un-disco-duro-externo/",
+    "destination": "/carcasas-y-docking/tipos-cable-usb-disco-duro-externo/",
+    "reason": "Migrar guía cables Micro-B/USB-C/USB4 a hub Carcasas y Docking"
+  },
+  {
+    "source": "/pc/como-se-llama-el-disco-duro-externo/",
+    "destination": "/hdd-externos/que-es-un-disco-duro-externo-para-que-sirve/",
+    "reason": "Canibalización 1 clic 118 imp. identificación disco externo"
+  },
+  {
+    "source": "/pc/cual-es-el-disco-duro-externo/",
+    "destination": "/hdd-externos/guia-compra-disco-duro-externo/",
+    "reason": "Fusión elección disco externo"
+  },
+  {
+    "source": "/pc/cual-es-el-disco-externo-mas-rapido/",
+    "destination": "/hdd-externos/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/pc/cual-es-el-mejor-disco-duro-para-pc/",
+    "destination": "/hdd-externos/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/pc/cual-es-la-capacidad-maxima-de-un-disco-duro-externo/",
+    "destination": "/hdd-externos/que-capacidad-elegir-disco-duro-externo/",
+    "reason": "Canibalización GSC 1.165 imp. capacidad disco duro"
+  },
+  {
+    "source": "/pc/cual-es-la-funcion-de-un-disco-duro-externo/",
+    "destination": "/hdd-externos/que-es-un-disco-duro-externo-para-que-sirve/",
+    "reason": "433 imp. en GSC — pilar maestro definición y usos del disco externo"
+  },
+  {
+    "source": "/pc/cual-es-la-funcion-del-disco-duro-de-la-computadora/",
+    "destination": "/formateo-y-soluciones/funcion-disco-duro-computadora/",
+    "reason": "2 clics y 2.126 imp. — fusionar explicación técnica del disco duro"
+  },
+  {
+    "source": "/pc/cuales-son-las-ventajas-de-utilizar-discos-duros-externos/",
+    "destination": "/hdd-externos/que-es-un-disco-duro-externo-para-que-sirve/",
+    "reason": "Fusión ventajas disco externo (33 imp.)"
+  },
+  {
+    "source": "/pc/cuales-son-los-tipos-de-discos-duros/",
+    "destination": "/ssd-externos/diferencias-hdd-vs-ssd-externo/",
+    "reason": "Fusión tipos de discos duros"
+  },
+  {
+    "source": "/pc/cuando-se-debe-utilizar-un-disco-duro-externo/",
+    "destination": "/hdd-externos/que-es-un-disco-duro-externo-para-que-sirve/",
+    "reason": "Fusión cuándo usar disco externo (39 imp.)"
+  },
+  {
+    "source": "/pc/cuando-se-malogra-un-disco-duro/",
+    "destination": "/formateo-y-soluciones/sintomas-disco-duro-externo-danado/",
+    "reason": "Fusión síntomas de fallo de disco duro"
+  },
+  {
+    "source": "/pc/cuantos-tipos-de-discos-duros-externos-hay/",
+    "destination": "/ssd-externos/diferencias-hdd-vs-ssd-externo/",
+    "reason": "Fusión tipos de discos externos"
+  },
+  {
+    "source": "/pc/que-hay-que-tener-en-cuenta-al-comprar-un-disco-duro-externo/",
+    "destination": "/hdd-externos/guia-compra-disco-duro-externo/",
+    "reason": "114 imp. — quitar año 2023 y consolidar guía de compra"
+  },
+  {
+    "source": "/pc/que-pasa-si-se-dana-el-disco-duro-externo/",
+    "destination": "/formateo-y-soluciones/sintomas-disco-duro-externo-danado/",
+    "reason": "Fusión diagnóstico daño disco externo"
+  },
+  {
+    "source": "/pc/que-es-un-disco-duro-externo/",
+    "destination": "/hdd-externos/que-es-un-disco-duro-externo-para-que-sirve/",
+    "reason": "Canibalización GSC 86 imp. definición disco externo"
+  },
+  {
+    "source": "/pc/que-es-un-1-tb/",
+    "destination": "/hdd-externos/que-capacidad-elegir-disco-duro-externo/",
+    "reason": "Fusión equivalencia 1 TB real (931 GiB)"
+  },
+  {
+    "source": "/pc/que-es-el-disco-externo-y-para-que-sirve/",
+    "destination": "/hdd-externos/que-es-un-disco-duro-externo-para-que-sirve/",
+    "reason": "Fusión definición y usos disco externo"
+  },
+  {
+    "source": "/pc/que-es-mejor-un-disco-externo-o-un-ssd/",
+    "destination": "/ssd-externos/diferencias-hdd-vs-ssd-externo/",
+    "reason": "Canibalización HDD vs SSD externo"
+  },
+  {
+    "source": "/pc/que-disco-duro-externo-es-recomendable-comprar/",
+    "destination": "/hdd-externos/guia-compra-disco-duro-externo/",
+    "reason": "Fusión guía compra disco externo"
+  },
+  {
+    "source": "/pc/que-precio-tiene-un-disco-duro/",
+    "destination": "/hdd-externos/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/pc/que-es-un-disco-duro-hdd-y-ssd/",
+    "destination": "/ssd-externos/diferencias-hdd-vs-ssd-externo/",
+    "reason": "1.035 imp. en GSC — guía maestra HDD vs SSD externo"
+  },
+  {
+    "source": "/pc/que-se-almacena-en-un-disco-duro-externo/",
+    "destination": "/hdd-externos/que-es-un-disco-duro-externo-para-que-sirve/",
+    "reason": "Fusión 1 clic 9 imp. qué se almacena"
+  },
+  {
+    "source": "/pc/que-se-puede-hacer-con-un-disco-duro-externo/",
+    "destination": "/hdd-externos/que-es-un-disco-duro-externo-para-que-sirve/",
+    "reason": "Canibalización GSC 377 imp. usos disco externo"
+  },
+  {
+    "source": "/pc/que-tiempo-dura-un-disco-duro-externo/",
+    "destination": "/pc/que-durabilidad-tiene-un-disco-duro-externo/",
+    "reason": "Canibalización GSC durabilidad/vida útil disco externo (116 imp.)"
+  },
+  {
+    "source": "/pc/que-beneficios-tiene-un-disco-duro-externo/",
+    "destination": "/hdd-externos/que-es-un-disco-duro-externo-para-que-sirve/",
+    "reason": "Fusión beneficios disco externo (72 imp.)"
+  },
+  {
+    "source": "/pc/que-es-mejor-un-disco-duro-externo-o-interno/",
+    "destination": "/hdd-externos/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/pc/que-capacidad-tiene-que-tener-un-disco-duro-externo/",
+    "destination": "/hdd-externos/que-capacidad-elegir-disco-duro-externo/",
+    "reason": "1.645 imp. en GSC — migrar de /pc/ a hub HDD y absorber duplicados de capacidad"
+  },
+  {
+    "source": "/consolas/como-formatear-un-disco-duro-externo-para-ps4/",
+    "destination": "/consolas/que-formato-debe-tener-un-disco-duro-externo-para-ps4/",
+    "reason": "Fusión guía formatear disco externo en PS4"
+  },
+  {
+    "source": "/consolas/cuanto-espacio-tiene-la-play-4-slim/",
+    "destination": "/consolas/que-capacidad-de-disco-duro-interno-soporta-ps4/",
+    "reason": "Fusión espacio PS4 Slim 500GB/1TB"
+  },
+  {
+    "source": "/consolas/que-disco-duros-externos-son-compatibles-con-ps4/",
+    "destination": "/consolas/que-disco-duro-le-puedo-poner-a-mi-ps4/",
+    "reason": "Canibalización discos externos compatibles PS4 (85 imp.)"
+  },
+  {
+    "source": "/consolas/que-discos-lee-la-ps4/",
+    "destination": "/consolas/que-tipo-de-discos-lee-ps4/",
+    "reason": "Canibalización qué discos lee la PS4 (187 imp.)"
+  },
+  {
+    "source": "/consolas/como-poner-mas-espacio-en-la-play-4/",
+    "destination": "/consolas/que-disco-duro-le-puedo-poner-a-mi-ps4/",
+    "reason": "Canibalización poner más espacio Play 4"
+  },
+  {
+    "source": "/consolas/cuanto-cuesta-un-disco-duro-ssd/",
+    "destination": "/consolas/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/consolas/como-tener-mas-espacio-en-mi-play-4/",
+    "destination": "/consolas/que-disco-duro-le-puedo-poner-a-mi-ps4/",
+    "reason": "Canibalización ampliar espacio Play 4 (137 imp.)"
+  },
+  {
+    "source": "/consolas/que-capacidad-de-disco-duro-soporta-ps4/",
+    "destination": "/consolas/que-capacidad-de-disco-duro-interno-soporta-ps4/",
+    "reason": "Fusión capacidad máxima PS4"
+  },
+  {
+    "source": "/consolas/como-hacer-que-mi-ps4-lea-los-discos/",
+    "destination": "/consolas/que-tipo-de-discos-lee-ps4/",
+    "reason": "Fusión lectura de discos PS4"
+  },
+  {
+    "source": "/consolas/como-funcionan-los-discos-de-ps4/",
+    "destination": "/consolas/que-tipo-de-discos-lee-ps4/",
+    "reason": "Fusión funcionamiento discos PS4 (205 imp.)"
+  },
+  {
+    "source": "/consolas/como-hago-para-tener-mas-espacio-en-mi-playstation-4/",
+    "destination": "/consolas/que-disco-duro-le-puedo-poner-a-mi-ps4/",
+    "reason": "Canibalización ampliar espacio PS4 (83 imp.)"
+  },
+  {
+    "source": "/consolas/cuanto-cuesta-un-disco-externo-para-ps4/",
+    "destination": "/consolas/que-disco-duro-le-puedo-poner-a-mi-ps4/",
+    "reason": "Fusión precios disco externo PS4 2023"
+  },
+  {
+    "source": "/consolas/que-disco-duro-es-bueno-para-ps4/",
+    "destination": "/consolas/que-disco-duro-le-puedo-poner-a-mi-ps4/",
+    "reason": "Canibalización mejores discos PS4 2021 (41 imp.)"
+  },
+  {
+    "source": "/consolas/cuanto-cuesta-cambiar-el-disco-duro-en-ps4/",
+    "destination": "/consolas/que-disco-duro-le-puedo-poner-a-mi-ps4/",
+    "reason": "Fusión precios cambio disco PS4"
+  },
+  {
+    "source": "/consolas/cuanto-disco-duro-soporta-ps4/",
+    "destination": "/consolas/que-capacidad-de-disco-duro-interno-soporta-ps4/",
+    "reason": "Canibalización capacidad PS4 (231 imp., título con backticks)"
+  },
+  {
+    "source": "/consolas/que-medida-de-disco-duro-interno-sirve-para-ps4/",
+    "destination": "/consolas/como-es-el-disco-duro-de-un-play-4/",
+    "reason": "Fusión medida 2,5 pulgadas 9,5mm PS4"
+  },
+  {
+    "source": "/consolas/que-tipo-de-disco-duro-usa-el-ps4/",
+    "destination": "/consolas/como-es-el-disco-duro-de-un-play-4/",
+    "reason": "Canibalización tipo disco duro PS4 (229 imp.)"
+  },
+  {
+    "source": "/consolas/como-saber-si-un-disco-duro-externo-sirve-para-ps4/",
+    "destination": "/consolas/que-disco-duro-le-puedo-poner-a-mi-ps4/",
+    "reason": "Fusión requisitos compatibilidad USB 3.0 PS4"
+  },
+  {
+    "source": "/consolas/que-formato-tiene-que-tener-un-usb-para-ps4/",
+    "destination": "/consolas/que-formato-necesita-un-disco-duro-para-ps4/",
+    "reason": "Canibalización formato USB PS4 (84 imp.)"
+  },
+  {
+    "source": "/consolas/que-formato-de-disco-duro-lee-la-ps4/",
+    "destination": "/consolas/que-formato-necesita-un-disco-duro-para-ps4/",
+    "reason": "Canibalización formato disco duro PS4 (1.315 imp.)"
+  },
+  {
+    "source": "/consolas/que-tipo-de-almacenamiento-usa-ps4/",
+    "destination": "/consolas/como-es-el-disco-duro-de-un-play-4/",
+    "reason": "Fusión tipo almacenamiento PS4"
+  },
+  {
+    "source": "/consolas/que-pasa-si-le-cambio-el-disco-duro-a-mi-ps4/",
+    "destination": "/consolas/que-disco-duro-le-puedo-poner-a-mi-ps4/",
+    "reason": "Fusión cambio disco duro PS4 (81 imp.)"
+  },
+  {
+    "source": "/consolas/que-tipo-de-disco-duro-usan-los-ps4/",
+    "destination": "/consolas/como-es-el-disco-duro-de-un-play-4/",
+    "reason": "Canibalización tipo disco duro PS4 (865 imp.)"
+  },
+  {
+    "source": "/consolas/que-tipo-de-usb-es-compatible-con-ps4/",
+    "destination": "/consolas/que-tipo-de-usb-es-compatible-con-ps4-2/",
+    "reason": "Canibalización GSC usb compatible con ps4 (184 imp. vs 2.802 imp.)"
+  },
+  {
+    "source": "/consolas/que-tipo-de-discos-lee-ps4-2/",
+    "destination": "/consolas/que-tipo-de-discos-lee-ps4/",
+    "reason": "Duplicado sufijo -2 discos lee PS4 (62 imp.)"
+  },
+  {
+    "source": "/resenas/toshiba-canvio-basics-el-disco-externo-portatil-que-necesitas-para-almacenar-tus-datos/",
+    "destination": "/hdd-externos/toshiba-canvio-basics-analisis/",
+    "reason": "Slug comercial limpio para Toshiba Canvio Basics (381 imp.)"
+  },
+  {
+    "source": "/resenas/descubre-el-disco-externo-seagate-de-2-tb-la-solucion-perfecta-para-tu-almacenamiento/",
+    "destination": "/hdd-externos/seagate-expansion-2tb-analisis/",
+    "reason": "Slug comercial limpio para Seagate 2TB (43 imp.)"
+  },
+  {
+    "source": "/resenas/descubre-el-ssd-portatil-sandisk-extreme-de-2-tb-la-mejor-solucion-de-almacenamiento-externo/",
+    "destination": "/ssd-externos/sandisk-extreme-2tb-ssd-portatil-analisis/",
+    "reason": "Slug comercial limpio para SanDisk Extreme SSD 2TB"
+  },
+  {
+    "source": "/resenas/descubre-el-wd-5tb-my-passport-el-disco-externo-portatil-que-necesitas/",
+    "destination": "/hdd-externos/wd-my-passport-5tb-analisis/",
+    "reason": "Slug comercial limpio para WD My Passport 5TB (162 imp.)"
+  },
+  {
+    "source": "/resenas/maxone-disco-externo-portatil-ultra-delgado-de-2-5-pulgadas-la-mejor-opcion-para-almacenamiento-versatil/",
+    "destination": "/hdd-externos/maxone-disco-duro-externo-portatil/",
+    "reason": "Acortar slug de 107 caracteres en reseña con clic en GSC"
+  },
+  {
+    "source": "/resenas/mini-disco-duro-portatil-lacie-rugged-usb-3-0-la-solucion-perfecta-para-tu-almacenamiento/",
+    "destination": "/hdd-externos/lacie-rugged-mini-usb-3-0-analisis/",
+    "reason": "Slug comercial limpio para LaCie Rugged Mini USB 3.0"
+  },
+  {
+    "source": "/guias/mejores-discos-externos-para-almacenar-fotos-y-videos/",
+    "destination": "/mac-y-creadores/mejores-discos-externos-fotos-y-videos/",
+    "reason": "Slug evergreen sin año 2023 para fotografía y vídeo"
+  },
+  {
+    "source": "/trucos/como-transferir-archivos-grandes-sin-errores-desde-tu-disco-externo/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/problemas-y-soluciones/que-hacer-si-tu-disco-externo-no-aparece-en-la-pc/",
+    "destination": "/formateo-y-soluciones/disco-duro-externo-no-aparece-en-pc/",
+    "reason": "114 imp. — guía maestra disco externo no detectado en Windows"
+  },
+  {
+    "source": "/seguridad/como-hacer-una-copia-de-seguridad-automatica-en-disco-externo/",
+    "destination": "/nas-y-backups/copia-seguridad-automatica-disco-externo/",
+    "reason": "Guía maestra copias automáticas Windows/Mac"
+  },
+  {
+    "source": "/guias/disco-duro-vs-ssd-externo-cual-te-conviene-mas/",
+    "destination": "/ssd-externos/diferencias-hdd-vs-ssd-externo/",
+    "reason": "Duplicado HDD vs SSD externo"
+  },
+  {
+    "source": "/problemas-y-soluciones/como-recuperar-archivos-de-un-disco-externo-danado/",
+    "destination": "/formateo-y-soluciones/recuperar-archivos-disco-externo-danado/",
+    "reason": "Guía segura recuperación de datos en disco externo"
+  },
+  {
+    "source": "/guias/que-disco-externo-comprar-para-copias-de-seguridad-seguras/",
+    "destination": "/nas-y-backups/mejores-discos-externos-copias-de-seguridad/",
+    "reason": "Migrar a hub NAS y Backups sin año 2023"
+  },
+  {
+    "source": "/guias/comparativa-entre-discos-portatiles-de-1tb-y-2tb/",
+    "destination": "/hdd-externos/disco-duro-externo-1tb-vs-2tb/",
+    "reason": "Acortar slug comparativa 1TB vs 2TB"
+  },
+  {
+    "source": "/problemas-y-soluciones/solucion-a-errores-de-lectura-en-disco-portatil/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/guias/discos-recomendados-para-guardar-juegos-de-pc/",
+    "destination": "/consolas/mejores-discos-externos-juegos-pc/",
+    "reason": "Migrar a hub Consolas y Gaming sin año 2023"
+  },
+  {
+    "source": "/guias/mejores-opciones-de-discos-externos-para-edicion-de-video/",
+    "destination": "/mac-y-creadores/mejores-discos-externos-edicion-video-4k/",
+    "reason": "Slug evergreen sin año 2023 para edición 4K"
+  },
+  {
+    "source": "/problemas-y-soluciones/disco-externo-no-se-monta-en-mac-como-solucionarlo/",
+    "destination": "/formateo-y-soluciones/disco-externo-no-se-monta-en-mac/",
+    "reason": "Guía maestra disco externo no monta en macOS"
+  },
+  {
+    "source": "/guias/discos-ideales-para-estudiantes-que-necesitan-espacio-portatil/",
+    "destination": "/ssd-externos/mejores-ssd-externos-para-estudiantes/",
+    "reason": "Duplicado discos para estudiantes"
+  },
+  {
+    "source": "/guias/que-disco-usar-si-trabajas-con-archivos-muy-pesados/",
+    "destination": "/mac-y-creadores/mejores-discos-externos-archivos-pesados/",
+    "reason": "1 clic y 19 imp. pos. 16.5 — migrar a hub Mac y Creadores"
+  },
+  {
+    "source": "/problemas-y-soluciones/mi-disco-externo-se-desconecta-solo-causas-y-solucion/",
+    "destination": "/formateo-y-soluciones/disco-externo-se-desconecta-solo/",
+    "reason": "Limpiar prefijo Título SEO y optimizar slug"
+  },
+  {
+    "source": "/guias/ssd-externo-para-transferencias-rapidas-modelos-destacados/",
+    "destination": "/ssd-externos/ventajas-discos-externos-usb-c/",
+    "reason": "Duplicado SSD transferencias rápidas 2023"
+  },
+  {
+    "source": "/guias/ventajas-de-los-discos-externos-con-conexion-usb-c/",
+    "destination": "/ssd-externos/ventajas-discos-externos-usb-c/",
+    "reason": "Migrar a hub SSD Externos con slug limpio"
+  },
+  {
+    "source": "/trucos/trucos-para-usar-tu-disco-externo-como-memoria-principal-en-pc/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/problemas-y-soluciones/como-arreglar-disco-externo-que-suena-pero-no-se-detecta/",
+    "destination": "/formateo-y-soluciones/disco-duro-externo-hace-ruido-no-detecta/",
+    "reason": "Diagnóstico pitidos y clics de cabezal en HDD"
+  },
+  {
+    "source": "/problemas-y-soluciones/error-de-acceso-denegado-al-abrir-disco-externo-que-hacer/",
+    "destination": "/formateo-y-soluciones/error-acceso-denegado-disco-externo/",
+    "reason": "Limpiar prefijo Título SEO y optimizar slug"
+  },
+  {
+    "source": "/guias/discos-ssd-externos-para-gamers-con-mejor-relacion-precio-capacidad/",
+    "destination": "/consolas/mejores-ssd-externos-gaming-calidad-precio/",
+    "reason": "1 clic y 111 imp. — acortar slug bajo hub Consolas y Gaming"
+  },
+  {
+    "source": "/problemas-y-soluciones/disco-externo-aparece-como-formato-raw-pasos-para-recuperarlo/",
+    "destination": "/formateo-y-soluciones/disco-duro-externo-formato-raw-solucion/",
+    "reason": "Guía técnica recuperación formato RAW sin perder datos"
+  },
+  {
+    "source": "/seguridad/discos-externos-con-cifrado-valen-la-pena/",
+    "destination": "/nas-y-backups/discos-externos-cifrado-hardware-aes-256/",
+    "reason": "Análisis cifrado hardware AES-256 vs software"
+  },
+  {
+    "source": "/problemas-y-soluciones/solucion-al-mensaje-formatear-disco-antes-de-usarlo/",
+    "destination": "/formateo-y-soluciones/error-formatear-disco-antes-de-usarlo/",
+    "reason": "Pos. 6.5 en GSC — solución mensaje formatear disco"
+  },
+  {
+    "source": "/problemas-y-soluciones/disco-externo-no-funciona-despues-de-actualizar-windows/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/trucos/consejos-para-usar-un-disco-externo-en-varios-dispositivos-sin-formatear/",
+    "destination": "/formateo-y-soluciones/usar-disco-externo-mac-y-windows-sin-formatear/",
+    "reason": "Guía exFAT cross-platform Mac + Windows"
+  },
+  {
+    "source": "/guias/discos-ssd-externos-para-disenadores-graficos-con-mejor-relacion-precio-capacidad/",
+    "destination": "/mac-y-creadores/mejores-ssd-externos-diseno-grafico/",
+    "reason": "Canibalización SSD diseño gráfico (18 imp.)"
+  },
+  {
+    "source": "/guias/discos-ssd-externos-para-disenadores-graficos-mas-recomendados-por-expertos/",
+    "destination": "/mac-y-creadores/mejores-ssd-externos-diseno-grafico/",
+    "reason": "30 imp. pos. 9.5 — consolidar cluster diseñadores gráficos"
+  },
+  {
+    "source": "/problemas-y-soluciones/disco-externo-que-no-aparece-en-discos-con-conexion-usb-c-como-solucionarlo-paso-a-paso/",
+    "destination": "/formateo-y-soluciones/disco-duro-externo-no-aparece-en-pc/",
+    "reason": "Canibalización disco no aparece USB-C (22 imp.)"
+  },
+  {
+    "source": "/seguridad/consejos-para-proteger-tus-archivos-en-disco-portatil/",
+    "destination": "/nas-y-backups/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/trucos/como-evitar-la-perdida-de-archivos-al-desconectar-tu-disco-externo/",
+    "destination": "/formateo-y-soluciones/como-expulsar-disco-duro-externo-seguro/",
+    "reason": "Fusión extracción segura de disco externo"
+  },
+  {
+    "source": "/trucos/formas-de-acelerar-la-transferencia-de-datos-en-discos-externos/",
+    "destination": "/formateo-y-soluciones/acelerar-transferencia-datos-disco-externo/",
+    "reason": "Optimización caché de escritura y puertos USB"
+  },
+  {
+    "source": "/seguridad/como-usar-tu-disco-externo-para-respaldar-documentos-importantes/",
+    "destination": "/nas-y-backups/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/trucos/que-hacer-para-mantener-tu-disco-externo-siempre-optimizado/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/guias/discos-ssd-externos-para-estudiantes-mas-valorados-por-los-usuarios/",
+    "destination": "/ssd-externos/mejores-ssd-externos-para-estudiantes/",
+    "reason": "2 clics y 39 imp. pos. 13.1 — acortar slug y quitar año 2023"
+  },
+  {
+    "source": "/seguridad/que-software-usar-para-hacer-copias-de-seguridad-en-disco-externo/",
+    "destination": "/nas-y-backups/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/trucos/como-trabajar-directamente-desde-el-disco-externo-sin-ralentizar-el-sistema/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/seguridad/como-cifrar-un-disco-externo-completo-paso-a-paso/",
+    "destination": "/nas-y-backups/como-cifrar-disco-duro-externo-contrasena/",
+    "reason": "Guía maestra BitLocker, FileVault y VeraCrypt"
+  },
+  {
+    "source": "/trucos/trucos-para-organizar-carpetas-y-archivos-en-tu-disco-portatil/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/guias/discos-ssd-externos-para-usuarios-de-mac-mejores-opciones-por-velocidad-de-transferencia/",
+    "destination": "/mac-y-creadores/mejores-ssd-externos-para-mac/",
+    "reason": "Canibalización SSD para Mac (20 imp.)"
+  },
+  {
+    "source": "/guias/discos-ssd-externos-para-usuarios-de-mac-con-mejor-relacion-precio-capacidad/",
+    "destination": "/mac-y-creadores/mejores-ssd-externos-para-mac/",
+    "reason": "Canibalización SSD para Mac (16 imp.)"
+  },
+  {
+    "source": "/guias/discos-ssd-externos-para-usuarios-de-mac-mas-recomendados-por-expertos/",
+    "destination": "/mac-y-creadores/mejores-ssd-externos-para-mac/",
+    "reason": "64 imp. — consolidar cluster SSD para Mac en slug limpio"
+  },
+  {
+    "source": "/seguridad/errores-comunes-al-hacer-backups-en-discos-externos/",
+    "destination": "/nas-y-backups/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/seguridad/como-mantener-tus-copias-de-seguridad-seguras-y-actualizadas/",
+    "destination": "/nas-y-backups/",
+    "reason": "Poda standalone a Hub temático"
+  },
+  {
+    "source": "/guias/discos-hdd-portatiles-para-disenadores-graficos-con-mejor-compatibilidad/",
+    "destination": "/mac-y-creadores/mejores-ssd-externos-diseno-grafico/",
+    "reason": "Canibalización discos diseño gráfico (28 imp.)"
+  },
+  {
+    "source": "/seguridad/como-proteger-tus-archivos-con-contrasena-en-discos-ssd-externos/",
+    "destination": "/nas-y-backups/como-cifrar-disco-duro-externo-contrasena/",
+    "reason": "Canibalización contraseña SSD externos (37 imp.)"
+  },
+  {
+    "source": "/problemas-y-soluciones/disco-externo-que-no-aparece-en-discos-con-conexion-usb-c-soluciones-caseras-que-funcionan/",
+    "destination": "/formateo-y-soluciones/disco-duro-externo-no-aparece-en-pc/",
+    "reason": "Canibalización disco no aparece USB-C (17 imp.)"
+  },
+  {
+    "source": "/problemas-y-soluciones/disco-externo-que-no-aparece-en-discos-con-conexion-usb-c-cuando-es-momento-de-reemplazarlo/",
+    "destination": "/formateo-y-soluciones/disco-duro-externo-no-aparece-en-pc/",
+    "reason": "Canibalización disco no aparece USB-C (18 imp.)"
+  },
+  {
+    "source": "/seguridad/como-proteger-tus-archivos-con-contrasena-usando-discos-con-cifrado-por-hardware/",
+    "destination": "/nas-y-backups/discos-externos-cifrado-hardware-aes-256/",
+    "reason": "Canibalización cifrado hardware"
+  },
+  {
+    "source": "/problemas-y-soluciones/disco-externo-que-no-aparece-en-discos-ssd-externos-como-verificar-si-el-puerto-usb-falla/",
+    "destination": "/formateo-y-soluciones/disco-duro-externo-no-aparece-en-pc/",
+    "reason": "Canibalización disco no aparece USB (43 imp.)"
+  },
+  {
+    "source": "/problemas-y-soluciones/disco-externo-que-no-aparece-en-discos-portatiles-hdd-que-hacer-si-el-disco-sigue-sin-responder/",
+    "destination": "/formateo-y-soluciones/disco-duro-externo-no-aparece-en-pc/",
+    "reason": "Canibalización HDD no responde (18 imp.)"
+  },
+  {
+    "source": "/category/consolas/",
+    "destination": "/consolas/",
+    "reason": "Categoría WP consolas a Silo"
+  },
+  {
+    "source": "/category/consolas/page/:page/",
+    "destination": "/consolas/",
+    "reason": "Paginación categoría WP consolas"
+  },
+  {
+    "source": "/category/pc/",
+    "destination": "/hdd-externos/",
+    "reason": "Categoría WP pc a Silo"
+  },
+  {
+    "source": "/category/pc/page/:page/",
+    "destination": "/hdd-externos/",
+    "reason": "Paginación categoría WP pc"
+  },
+  {
+    "source": "/category/resenas/",
+    "destination": "/ssd-externos/",
+    "reason": "Categoría WP resenas a Silo"
+  },
+  {
+    "source": "/category/resenas/page/:page/",
+    "destination": "/ssd-externos/",
+    "reason": "Paginación categoría WP resenas"
+  },
+  {
+    "source": "/category/guias/",
+    "destination": "/ssd-externos/",
+    "reason": "Categoría WP guias a Silo"
+  },
+  {
+    "source": "/category/guias/page/:page/",
+    "destination": "/ssd-externos/",
+    "reason": "Paginación categoría WP guias"
+  },
+  {
+    "source": "/category/problemas-y-soluciones/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Categoría WP problemas-y-soluciones a Silo"
+  },
+  {
+    "source": "/category/problemas-y-soluciones/page/:page/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Paginación categoría WP problemas-y-soluciones"
+  },
+  {
+    "source": "/category/seguridad/",
+    "destination": "/nas-y-backups/",
+    "reason": "Categoría WP seguridad a Silo"
+  },
+  {
+    "source": "/category/seguridad/page/:page/",
+    "destination": "/nas-y-backups/",
+    "reason": "Paginación categoría WP seguridad"
+  },
+  {
+    "source": "/category/trucos/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Categoría WP trucos a Silo"
+  },
+  {
+    "source": "/category/trucos/page/:page/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Paginación categoría WP trucos"
+  },
+  {
+    "source": "/pc/",
+    "destination": "/hdd-externos/",
+    "reason": "Hub legacy /pc/ a HDD Externos (sin afectar 5 URLs keep_and_boost /pc/<slug>/)"
+  },
+  {
+    "source": "/resenas/",
+    "destination": "/ssd-externos/",
+    "reason": "Hub legacy /resenas/ a SSD Externos"
+  },
+  {
+    "source": "/guias/",
+    "destination": "/ssd-externos/",
+    "reason": "Hub legacy /guias/ a SSD Externos"
+  },
+  {
+    "source": "/problemas-y-soluciones/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Hub legacy /problemas-y-soluciones/"
+  },
+  {
+    "source": "/seguridad/",
+    "destination": "/nas-y-backups/",
+    "reason": "Hub legacy /seguridad/"
+  },
+  {
+    "source": "/trucos/",
+    "destination": "/formateo-y-soluciones/",
+    "reason": "Hub legacy /trucos/"
+  }
+]

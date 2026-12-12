@@ -1,0 +1,88 @@
+import Link from "next/link";
+import { LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_NAME } from "@/lib/site";
+
+const SILO_LINKS = [
+  { href: "/ssd-externos/", label: "SSD Externos Portátiles" },
+  { href: "/hdd-externos/", label: "Discos Duros HDD Externos" },
+  { href: "/consolas/", label: "Consolas y Gaming (PS5/PS4/Xbox)" },
+  { href: "/mac-y-creadores/", label: "Mac, iPhone Pro y Creadores" },
+  { href: "/carcasas-y-docking/", label: "Carcasas NVMe, Docking y Cables" },
+  { href: "/nas-y-backups/", label: "Servidores NAS y Copias 3-2-1" },
+  { href: "/formateo-y-soluciones/", label: "Formateo y Solución de Errores" },
+];
+
+const LEGAL_LINKS = [
+  { href: "/sobre-nosotros/", label: "Sobre Nosotros y Metodología" },
+  { href: "/aviso-afiliados-amazon/", label: "Aviso de Afiliados de Amazon" },
+  { href: "/aviso-legal/", label: "Aviso Legal" },
+  { href: "/politica-privacidad/", label: "Política de Privacidad" },
+  { href: "/politica-de-cookies/", label: "Política de Cookies" },
+  { href: "/terminos-y-condiciones/", label: "Términos y Condiciones" },
+  { href: "/contacto/", label: "Contacto" },
+];
+
+export default function Footer() {
+  return (
+    <footer className="border-t border-slate-800 bg-[#060b14] text-slate-300">
+      <div className="wrap grid gap-10 py-14 md:grid-cols-3">
+        <div>
+          <Link href="/" className="inline-flex items-center gap-2.5 font-display text-xl font-extrabold text-white">
+            <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-[#06b6d4] to-[#0284c7] text-base">
+              💾
+            </span>
+            <span>
+              Disco<span className="text-[#38bdf8]">Externo</span>.com
+            </span>
+          </Link>
+          <p className="mt-4 text-sm leading-relaxed text-slate-400">
+            Guías técnicas independientes sobre unidades SSD externas, discos duros HDD, compatibilidad con consolas,
+            macOS, Windows, carcasas NVMe, servidores NAS y protocolos de respaldo de datos.
+          </p>
+          <p className="mt-4 text-xs leading-relaxed text-slate-500">
+            En calidad de Afiliado de Amazon, {SITE_NAME} obtiene ingresos por las compras adscritas que cumplen los
+            requisitos aplicables, sin coste adicional para el comprador.
+          </p>
+        </div>
+
+        <div>
+          <h3 className="font-display text-sm font-extrabold uppercase tracking-wider text-white">
+            Categorías de Almacenamiento
+          </h3>
+          <ul className="mt-4 space-y-2.5 text-sm">
+            {SILO_LINKS.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="text-slate-400 transition hover:text-[#38bdf8]">
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h3 className="font-display text-sm font-extrabold uppercase tracking-wider text-white">
+            Información Legal y E-E-A-T
+          </h3>
+          <ul className="mt-4 space-y-2.5 text-sm">
+            {LEGAL_LINKS.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="text-slate-400 transition hover:text-[#38bdf8]">
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <div className="border-t border-slate-800/80 py-6">
+        <div className="wrap flex flex-col justify-between gap-2 text-xs text-slate-500 sm:flex-row">
+          <p>
+            © {new Date().getFullYear()} {SITE_NAME} — Titularidad de {LEGAL_OWNER}, domiciliado en {LEGAL_LOCATION}.
+          </p>
+          <p>Contacto editorial y legal: {LEGAL_EMAIL}</p>
+        </div>
+      </div>
+    </footer>
+  );
+}

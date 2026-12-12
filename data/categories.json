@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "ssd-externos",
+    "name": "SSD Externos Portátiles",
+    "short": "SSD Externos",
+    "intro": "Análisis técnico, velocidades sostenidas en MB/s y comparativas de unidades SSD externas USB-C 3.2 Gen 2 (10 Gbps), Gen 2x2 (20 Gbps), USB4 y Thunderbolt 4 (40 Gbps) con protección IP65/IP68.",
+    "order": 1,
+    "color": "cyan",
+    "icon": "⚡"
+  },
+  {
+    "slug": "hdd-externos",
+    "name": "Discos Duros HDD Externos",
+    "short": "HDD Externos",
+    "intro": "Guías de compra y pruebas reales de discos duros externos portátiles de 2,5 pulgadas (1 TB a 5 TB) y unidades de sobremesa de 3,5 pulgadas (8 TB a 24 TB) con grabación CMR frente a SMR.",
+    "order": 2,
+    "color": "blue",
+    "icon": "💾"
+  },
+  {
+    "slug": "consolas",
+    "name": "Consolas y Gaming",
+    "short": "Consolas",
+    "intro": "Almacenamiento ampliado y compatibilidad verificada para PS5, PS4, Xbox Series X|S, Nintendo Switch y consolas portátiles PC: formatos, tiempos de carga y discos recomendados.",
+    "order": 3,
+    "color": "indigo",
+    "icon": "🎮"
+  },
+  {
+    "slug": "mac-y-creadores",
+    "name": "Mac, iPhone Pro y Creadores",
+    "short": "Mac y Creadores",
+    "intro": "Unidades externas optimizadas para MacBook M1–M4, Time Machine en APFS, SSD MagSafe para grabación directa ProRes 4K en iPhone Pro y edición de vídeo RAW sin pérdida de fotogramas.",
+    "order": 4,
+    "color": "sky",
+    "icon": "🎬"
+  },
+  {
+    "slug": "carcasas-y-docking",
+    "name": "Carcasas NVMe, Docking y Cables",
+    "short": "Carcasas y Docking",
+    "intro": "Carcasas M.2 NVMe USB-C y USB4 con disipación térmica, adaptadores SATA, estaciones docking clonadoras dual-bay, cables certificados 40 Gbps y fundas rígidas de protección.",
+    "order": 5,
+    "color": "teal",
+    "icon": "🔌"
+  },
+  {
+    "slug": "nas-y-backups",
+    "name": "Servidores NAS y Copias de Seguridad",
+    "short": "NAS y Backups",
+    "intro": "Servidores NAS domésticos y profesionales Synology, QNAP y UGREEN, discos CMR 24/7, arreglos RAID, estrategia de respaldo 3-2-1 y cifrado por hardware AES-256.",
+    "order": 6,
+    "color": "emerald",
+    "icon": "🛡️"
+  },
+  {
+    "slug": "formateo-y-soluciones",
+    "name": "Formateo, Archivos y Solución de Errores",
+    "short": "Formateo y Errores",
+    "intro": "Soluciones paso a paso para discos externos no reconocidos en Windows, macOS o Smart TV, errores de formato RAW, sistemas exFAT vs NTFS vs APFS, caché SLC y diagnóstico S.M.A.R.T.",
+    "order": 7,
+    "color": "amber",
+    "icon": "🔧"
+  }
+]

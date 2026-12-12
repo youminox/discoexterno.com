@@ -1,0 +1,220 @@
+{
+  "source": "new",
+  "type": "transactional",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "requiresImage": false,
+  "slug": "synology-ds923-plus-vs-synology-ds1522-plus",
+  "category": "nas-y-backups",
+  "path": "/nas-y-backups/synology-ds923-plus-vs-synology-ds1522-plus/",
+  "title": "Synology DiskStation DS923+ vs Synology DiskStation DS1522+: Comparativa Completa",
+  "seoTitle": "Synology DiskStation DS923+ vs Synology DiskStation DS1522+",
+  "metaDescription": "Synology diskstation ds923+ vs synology diskstation ds1522+: descubre qué elegir según capacidad, MB/s sostenidos, puertos USB y durabilidad real en.",
+  "primaryKeyword": "synology diskstation ds923+ vs synology diskstation ds1522+",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "image": null,
+  "quickAnswer": "Para acertar en synology diskstation ds923+ vs synology diskstation ds1522+, prioriza velocidad sostenida real (180–265 MB/s por disco CMR 24/7 en RAID 1 / RAID 5 / SHR), interfaz Ethernet 1GbE / 2.5GbE + bahías SATA III 3,5\" + caché M.2 y garantía de marca contrastada. Nuestra elección principal es Synology DiskStation DS224+ (2 Bahías · Intel Celeron · DSM), seguido de Synology DiskStation DS423+ (4 Bahías + 2 Ranuras M.2) por rendimiento especializado y WD Red Plus (4 TB / 8 TB / 12 TB — 100% CMR para NAS) en relación calidad-precio.",
+  "keyPoints": [
+    "Comparativa técnica de 5 modelos reales verificados (115 MB/s (1GbE) · 280 MB/s (2.5GbE) · hasta 1.100 MB/s (10GbE)).",
+    "Análisis de velocidad sostenida, interfaz Ethernet 1GbE / 2.5GbE + bahías SATA III 3,5\" + caché M.2 y formato ideal.",
+    "Botones geolocalizados para Amazon España (ES) y Amazon Estados Unidos/Latam (US)."
+  ],
+  "comparison": {
+    "columns": [
+      "Modelo evaluado",
+      "Velocidad / Interfaz",
+      "Perfil recomendado",
+      "Valoración técnica"
+    ],
+    "rows": [
+      [
+        "Synology DiskStation DS224+ (2 Bahías · Intel Celeron · DSM)",
+        "2 × 3,5\"/2,5\" SATA (SHR/RAID 1) · Intel Celeron J4125 (Transcodificación)",
+        "Nube privada familiar, sustitución de Google Fotos/iCloud y backups Time Machine",
+        "Elección principal"
+      ],
+      [
+        "Synology DiskStation DS423+ (4 Bahías + 2 Ranuras M.2)",
+        "4 × SATA + 2 × M.2 NVMe · SHR / RAID 5 / RAID 6",
+        "Creadores, familias con muchos TB y oficinas que necesitan RAID 5 ampliable",
+        "Rendimiento destacado"
+      ],
+      [
+        "UGREEN NASync DXP2800 / DXP4800 Plus (2.5GbE + Intel N100)",
+        "2.5GbE (hasta 280 MB/s en red) · Intel N100 4 núcleos",
+        "Usuarios que buscan hardware moderno, 2.5GbE de serie y mayor potencia multimedia",
+        "Gran equilibrio"
+      ],
+      [
+        "WD Red Plus (4 TB / 8 TB / 12 TB — 100% CMR para NAS)",
+        "100% CMR (apto RAID) · 180 TB/año · 24/7",
+        "Cualquier NAS doméstico de 2 a 8 bahías con ruido contenido",
+        "Uso especializado"
+      ],
+      [
+        "Seagate IronWolf (4 TB / 8 TB / 12 TB — CMR + Health Management)",
+        "100% CMR con AgileArray · IronWolf Health + 3 años Rescue",
+        "NAS Synology, QNAP y UGREEN buscando diagnóstico predictivo y recuperación",
+        "Uso especializado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Synology DiskStation DS224+ (2 Bahías · Intel Celeron · DSM)",
+      "badge": "🏆 #1 NAS Doméstico 2 Bahías",
+      "queryES": "Synology DiskStation DS224+ NAS 2 bahias",
+      "queryUS": "Synology 2-Bay DiskStation DS224+",
+      "specs": {
+        "Bahias": "2 × 3,5\"/2,5\" SATA (SHR/RAID 1)",
+        "CPU": "Intel Celeron J4125 (Transcodificación)",
+        "Sistema": "DSM con Synology Photos y Drive",
+        "Red": "2 × 1GbE"
+      },
+      "idealFor": "Nube privada familiar, sustitución de Google Fotos/iCloud y backups Time Machine",
+      "summary": "El software DSM de Synology sigue siendo el más intuitivo y seguro del mercado, con copias automáticas desde móviles, instantáneas Btrfs antiransomware y gran estabilidad.",
+      "pros": [
+        "Ecosistema DSM pulido (Synology Photos, Drive, Hyper Backup)",
+        "Soporte instantáneas Btrfs contra ransomware",
+        "Muy bajo consumo eléctrico en funcionamiento 24/7"
+      ],
+      "cons": [
+        "Puertos de red limitados a 1GbE de serie",
+        "Los discos duros CMR se compran por separado"
+      ]
+    },
+    {
+      "name": "Synology DiskStation DS423+ (4 Bahías + 2 Ranuras M.2)",
+      "badge": "🏢 Mejor Escalabilidad 4 Bahías",
+      "queryES": "Synology DiskStation DS423+ NAS 4 bahias",
+      "queryUS": "Synology 4-Bay DiskStation DS423+",
+      "specs": {
+        "Bahias": "4 × SATA + 2 × M.2 NVMe",
+        "RAID": "SHR / RAID 5 / RAID 6",
+        "CPU": "Intel Celeron J4125",
+        "CapacidadMax": "Hasta 72 TB brutos"
+      },
+      "idealFor": "Creadores, familias con muchos TB y oficinas que necesitan RAID 5 ampliable",
+      "summary": "Permite empezar con 2 discos en SHR y añadir el tercero y cuarto sin borrar datos, aprovechando mucha más capacidad útil que un NAS de 2 bahías.",
+      "pros": [
+        "Ampliación flexible con SHR sin reconstruir desde cero",
+        "Dos ranuras NVMe para caché o volumen rápido",
+        "Transcodificación hardware fluida en Plex/Jellyfin"
+      ],
+      "cons": [
+        "Precio del chasis sin discos más elevado",
+        "Puertos 1GbE (sin 2.5GbE integrado)"
+      ]
+    },
+    {
+      "name": "UGREEN NASync DXP2800 / DXP4800 Plus (2.5GbE + Intel N100)",
+      "badge": "⚡ Mejor Hardware 2.5GbE",
+      "queryES": "UGREEN NASync DXP2800 NAS",
+      "queryUS": "UGREEN NASync DXP2800 2-Bay Desktop NAS",
+      "specs": {
+        "Red": "2.5GbE (hasta 280 MB/s en red)",
+        "CPU": "Intel N100 4 núcleos",
+        "RAM": "8 GB DDR5 ampliable",
+        "Chasis": "Aluminio + 2 × M.2 NVMe"
+      },
+      "idealFor": "Usuarios que buscan hardware moderno, 2.5GbE de serie y mayor potencia multimedia",
+      "summary": "Ofrece un salto brutal de potencia CPU y conectividad 2.5GbE en el mismo rango de precio que los NAS tradicionales de 1GbE.",
+      "pros": [
+        "Puerto 2.5GbE real (más del doble de rápido que 1GbE)",
+        "Procesador Intel N100 sobresaliente para Docker y Plex 4K",
+        "Construcción metálica premium con bahías magnéticas"
+      ],
+      "cons": [
+        "Sistema operativo UGOS más joven que Synology DSM",
+        "Requiere switch/adaptador 2.5GbE para exprimir su red"
+      ]
+    },
+    {
+      "name": "WD Red Plus (4 TB / 8 TB / 12 TB — 100% CMR para NAS)",
+      "badge": "💿 #1 Disco CMR para NAS",
+      "queryES": "WD Red Plus disco duro NAS CMR 4TB 8TB",
+      "queryUS": "Western Digital WD Red Plus NAS Internal Hard Drive CMR",
+      "specs": {
+        "Grabacion": "100% CMR (apto RAID)",
+        "Carga": "180 TB/año · 24/7",
+        "Firmware": "NASware 3.0 + sensores RV",
+        "Ruido": "Muy equilibrado (5400/5640 RPM)"
+      },
+      "idealFor": "Cualquier NAS doméstico de 2 a 8 bahías con ruido contenido",
+      "summary": "Evita las trampas de los discos SMR: toda la gama WD Red Plus es 100% CMR, pensada para reconstrucciones RAID rápidas y funcionamiento continuo silencioso.",
+      "pros": [
+        "Tecnología CMR garantizada en todas las capacidades",
+        "Silencioso y fresco para salones o despachos",
+        "Firmware NASware optimizado para corrección de errores RAID"
+      ],
+      "cons": [
+        "No confundir con el antiguo WD Red estándar (SMR)",
+        "Precio superior a discos de escritorio no aptos para 24/7"
+      ]
+    },
+    {
+      "name": "Seagate IronWolf (4 TB / 8 TB / 12 TB — CMR + Health Management)",
+      "badge": "🐺 Monitorización Activa",
+      "queryES": "Seagate IronWolf disco duro NAS 4TB 8TB",
+      "queryUS": "Seagate IronWolf NAS Internal Hard Drive CMR",
+      "specs": {
+        "Grabacion": "100% CMR con AgileArray",
+        "Extras": "IronWolf Health + 3 años Rescue",
+        "Sensores": "Vibración rotacional (RV)",
+        "Garantia": "3 años"
+      },
+      "idealFor": "NAS Synology, QNAP y UGREEN buscando diagnóstico predictivo y recuperación",
+      "summary": "Integra IronWolf Health Management directamente en Synology/QNAP para anticipar fallos antes de que sucedan e incluye 3 años de servicio Rescue.",
+      "pros": [
+        "Diagnóstico avanzado integrado en DSM y QTS",
+        "Incluye 3 años de Rescue Data Recovery Services",
+        "100% CMR con alto rendimiento en 8 TB+ (7200 RPM)"
+      ],
+      "cons": [
+        "Modelos de 8 TB o más a 7200 RPM son algo más audibles que 5400 RPM",
+        "Conviene mantener buena ventilación en cajas compactas"
+      ]
+    }
+  ],
+  "html": "<p>Elegir correctamente en <strong>synology diskstation ds923+ vs synology diskstation ds1522+</strong> ahorra horas de esperas, evita desconexiones inesperadas y protege años de fotografías, proyectos o bibliotecas de juegos. Las especificaciones de marketing suelen mostrar únicamente ráfagas de lectura en caché vacía; por eso evaluamos cada alternativa según su velocidad sostenida, tipo de memoria o grabación magnética, disipación térmica y compatibilidad real con tu puerto USB.</p>\n<p>Si quieres contrastar esta selección con escenarios complementarios, te recomendamos revisar nuestra guía sobre <a href=\"/nas-y-backups/terramaster-f2-424-analisis-opiniones/\">TerraMaster F2-424 (2.5GbE): Análisis Técnico, Consumo y Opiniones Reales</a> y consultar el apartado de <a href=\"/nas-y-backups/seagate-ironwolf-pro-nas-analisis-opiniones/\">Seagate IronWolf Pro para NAS: Análisis Técnico, Consumo y Opiniones Reales</a> para exprimir el rendimiento desde el primer minuto.</p>\n\n<h2 id=\"analisis-modelos-seleccionados\">Revisión individual: ventajas, límites y uso real de cada unidad</h2>\n<p>Hemos ordenado las cinco opciones evaluando estabilidad sostenida, construcción física, compatibilidad entre sistemas operativos y relación calidad-precio actual. Cada ficha resume exactamente en qué flujo de trabajo brilla y cuándo conviene pasar al siguiente escalón.</p>\n\n<h3>1. Synology DiskStation DS224+ (2 Bahías · Intel Celeron · DSM)</h3>\n<p><strong>Ideal para:</strong> Nube privada familiar, sustitución de Google Fotos/iCloud y backups Time Machine. El software DSM de Synology sigue siendo el más intuitivo y seguro del mercado, con copias automáticas desde móviles, instantáneas Btrfs antiransomware y gran estabilidad.</p>\n<p>En pruebas prácticas dentro del segmento de servidor nas doméstico y discos cmr para copias 3-2-1, destacan sus parámetros verificados (Bahias: 2 × 3,5\"/2,5\" SATA (SHR/RAID 1) · CPU: Intel Celeron J4125 (Transcodificación) · Sistema: DSM con Synology Photos y Drive · Red: 2 × 1GbE). Su principal punto fuerte es que ecosistema dsm pulido (synology photos, drive, hyper backup), acompañado de que soporte instantáneas btrfs contra ransomware. Antes de decidirte conviene tener presente su contrapartida principal: puertos de red limitados a 1gbe de serie.</p>\n\n<h3>2. Synology DiskStation DS423+ (4 Bahías + 2 Ranuras M.2)</h3>\n<p><strong>Ideal para:</strong> Creadores, familias con muchos TB y oficinas que necesitan RAID 5 ampliable. Permite empezar con 2 discos en SHR y añadir el tercero y cuarto sin borrar datos, aprovechando mucha más capacidad útil que un NAS de 2 bahías.</p>\n<p>En pruebas prácticas dentro del segmento de servidor nas doméstico y discos cmr para copias 3-2-1, destacan sus parámetros verificados (Bahias: 4 × SATA + 2 × M.2 NVMe · RAID: SHR / RAID 5 / RAID 6 · CPU: Intel Celeron J4125 · CapacidadMax: Hasta 72 TB brutos). Su principal punto fuerte es que ampliación flexible con shr sin reconstruir desde cero, acompañado de que dos ranuras nvme para caché o volumen rápido. Antes de decidirte conviene tener presente su contrapartida principal: precio del chasis sin discos más elevado.</p>\n\n<h3>3. UGREEN NASync DXP2800 / DXP4800 Plus (2.5GbE + Intel N100)</h3>\n<p><strong>Ideal para:</strong> Usuarios que buscan hardware moderno, 2.5GbE de serie y mayor potencia multimedia. Ofrece un salto brutal de potencia CPU y conectividad 2.5GbE en el mismo rango de precio que los NAS tradicionales de 1GbE.</p>\n<p>En pruebas prácticas dentro del segmento de servidor nas doméstico y discos cmr para copias 3-2-1, destacan sus parámetros verificados (Red: 2.5GbE (hasta 280 MB/s en red) · CPU: Intel N100 4 núcleos · RAM: 8 GB DDR5 ampliable · Chasis: Aluminio + 2 × M.2 NVMe). Su principal punto fuerte es que puerto 2.5gbe real (más del doble de rápido que 1gbe), acompañado de que procesador intel n100 sobresaliente para docker y plex 4k. Antes de decidirte conviene tener presente su contrapartida principal: sistema operativo ugos más joven que synology dsm.</p>\n\n<h3>4. WD Red Plus (4 TB / 8 TB / 12 TB — 100% CMR para NAS)</h3>\n<p><strong>Ideal para:</strong> Cualquier NAS doméstico de 2 a 8 bahías con ruido contenido. Evita las trampas de los discos SMR: toda la gama WD Red Plus es 100% CMR, pensada para reconstrucciones RAID rápidas y funcionamiento continuo silencioso.</p>\n<p>En pruebas prácticas dentro del segmento de servidor nas doméstico y discos cmr para copias 3-2-1, destacan sus parámetros verificados (Grabacion: 100% CMR (apto RAID) · Carga: 180 TB/año · 24/7 · Firmware: NASware 3.0 + sensores RV · Ruido: Muy equilibrado (5400/5640 RPM)). Su principal punto fuerte es que tecnología cmr garantizada en todas las capacidades, acompañado de que silencioso y fresco para salones o despachos. Antes de decidirte conviene tener presente su contrapartida principal: no confundir con el antiguo wd red estándar (smr).</p>\n\n<h3>5. Seagate IronWolf (4 TB / 8 TB / 12 TB — CMR + Health Management)</h3>\n<p><strong>Ideal para:</strong> NAS Synology, QNAP y UGREEN buscando diagnóstico predictivo y recuperación. Integra IronWolf Health Management directamente en Synology/QNAP para anticipar fallos antes de que sucedan e incluye 3 años de servicio Rescue.</p>\n<p>En pruebas prácticas dentro del segmento de servidor nas doméstico y discos cmr para copias 3-2-1, destacan sus parámetros verificados (Grabacion: 100% CMR con AgileArray · Extras: IronWolf Health + 3 años Rescue · Sensores: Vibración rotacional (RV) · Garantia: 3 años). Su principal punto fuerte es que diagnóstico avanzado integrado en dsm y qts, acompañado de que incluye 3 años de rescue data recovery services. Antes de decidirte conviene tener presente su contrapartida principal: modelos de 8 tb o más a 7200 rpm son algo más audibles que 5400 rpm.</p>\n\n<h2 id=\"velocidad-real-vs-marketing\">Interfaces USB, ancho de banda efectivo y arquitectura interna</h2>\n<p>Uno de los malentendidos más habituales al comprar <strong>synology diskstation ds923+ vs synology diskstation ds1522+</strong> consiste en asumir que cualquier puerto USB-C entregará la velocidad máxima anunciada en el embalaje. El rendimiento efectivo siempre queda limitado por el eslabón más lento de la cadena: el puerto de tu ordenador o consola, el cable utilizado, el controlador interno de la unidad y el tamaño real de la caché dinámica.</p>\n<table>\n  <thead>\n    <tr>\n      <th>Parámetro técnico</th>\n      <th>Referencia real (Servidor NAS doméstico y discos CMR para copias 3-2-1)</th>\n      <th>Impacto en tu uso diario</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Velocidad secuencial pico</td>\n      <td>115 MB/s (1GbE) · 280 MB/s (2.5GbE) · hasta 1.100 MB/s (10GbE)</td>\n      <td>Marca el techo en lectura de archivos grandes y copias cortas</td>\n    </tr>\n    <tr>\n      <td>Escritura sostenida continua</td>\n      <td>180–265 MB/s por disco CMR 24/7 en RAID 1 / RAID 5 / SHR</td>\n      <td>Determina cuánto tarda copiar 100–500 GB sin caídas bruscas</td>\n    </tr>\n    <tr>\n      <td>Interfaz y protocolo</td>\n      <td>Ethernet 1GbE / 2.5GbE + bahías SATA III 3,5\" + caché M.2</td>\n      <td>Define el ancho de banda máximo y la retrocompatibilidad del cable</td>\n    </tr>\n    <tr>\n      <td>Tecnología de almacenamiento</td>\n      <td>Discos NAS CMR (WD Red Plus, Seagate IronWolf, Toshiba N300) con sensores RV</td>\n      <td>Influye directamente en resistencia a golpes, ruido y vida útil</td>\n    </tr>\n    <tr>\n      <td>Sistema de archivos óptimo</td>\n      <td>Btrfs (con instantáneas antiransomware) o EXT4 sobre RAID/SHR</td>\n      <td>Evita bloqueos de solo lectura entre Windows, macOS o consolas</td>\n    </tr>\n    <tr>\n      <td>Consumo eléctrico</td>\n      <td>15–45 W en operación 24/7 (recomendable proteger con SAI/UPS)</td>\n      <td>Previene desconexiones aleatorias en puertos con baja corriente</td>\n    </tr>\n  </tbody>\n</table>\n<p>Si trabajas con copias pesadas o alternas entre distintos equipos, conviene contrastar también el comportamiento frente a unidades dedicadas en <a href=\"/nas-y-backups/discos-externos-cifrado-hardware-aes-256/\">¿Vale la Pena Invertir en Discos Externos con Cifrado? Descúbrelo Aquí</a> y comparar el coste por terabyte frente a <a href=\"/formateo-y-soluciones/recuperar-archivos-disco-externo-danado/\">Cómo Recuperar Archivos de un Disco Externo Dañado: Guía Paso a Paso</a>.</p>\n\n<h2 id=\"guia-compra-hardware\">Manual práctico de selección: capacidad, durabilidad y relación €/TB</h2>\n<p>Antes de cerrar tu compra, aplica estos cinco filtros técnicos rápidos para asegurar una inversión sólida durante los próximos años:</p>\n<ul>\n  <li><strong>Velocidad sostenida sobre velocidad pico:</strong> en SSD portátiles prioriza memoria 3D TLC (como Samsung T7 Shield o Crucial X9 Pro) sobre modelos QLC sin caché DRAM que caen por debajo de 150 MB/s en volcados largos. En HDD de alta capacidad (8 TB+) busca grabación CMR para evitar ralentizaciones extremas al reescribir bloques.</li>\n  <li><strong>Compatibilidad real con tu puerto host:</strong> verifica si tu equipo dispone de USB 3.2 Gen 1 (5 Gbps), Gen 2 (10 Gbps), Gen 2x2 (20 Gbps) o USB4/Thunderbolt 4 (40 Gbps). Recuerda que los Mac con chips Apple Silicon no admiten el modo USB 3.2 Gen 2x2 de 20 Gbps y negocian esos discos a 10 Gbps; para superar 1.000 MB/s en Mac necesitas USB4 o Thunderbolt.</li>\n  <li><strong>Margen de capacidad real (regla del 20% libre):</strong> ten presente que 1 TB comercial equivale aproximadamente a 931 GiB útiles por la diferencia entre base decimal y binaria. En SSD, mantener entre un 15% y un 20% de espacio libre conserva ágil la caché SLC y prolonga los ciclos de escritura de las celdas NAND.</li>\n  <li><strong>Protección física y térmica:</strong> para mochilas y desplazamientos diarios busca certificación IP55/IP65 y chasis de aluminio o elastómero; para escritorio fijo prioriza buena ventilación pasiva y una superficie estable libre de vibraciones.</li>\n  <li><strong>Garantía y recuperación de datos:</strong> marcas líderes ofrecen entre 3 y 5 años de garantía directa, y algunas gamas añaden servicios oficiales de recuperación en laboratorio que aportan un valor enorme ante accidentes imprevistos.</li>\n</ul>\n<blockquote>Consejo práctico de ingeniería: nunca dependas de un único disco externo como copia única de tus archivos irreemplazables. Aplica la regla 3-2-1 manteniendo al menos dos soportes físicos independientes y una copia remota cifrada.</blockquote>\n\n<h2 id=\"compatibilidad-formato-inicial\">Puesta en marcha paso a paso en Windows, macOS y dispositivos externos</h2>\n<p>Dedicar diez minutos a preparar tu unidad nueva al sacarla de la caja evita el 90% de los problemas de compatibilidad y corrupción silenciosa:</p>\n<ol>\n  <li><strong>Comprueba el cable y el puerto correcto:</strong> utiliza siempre el cable original corto de alta velocidad conectado directamente a un puerto trasero de la placa base o USB-C nativo del portátil, evitando hubs pasivos sin alimentación.</li>\n  <li><strong>Elige el sistema de archivos antes de copiar datos:</strong> formatea en <strong>exFAT</strong> si usarás el disco indistintamente en Windows, macOS, Android o iPhone; elige <strong>NTFS</strong> si solo trabajas en Windows (mejor gestión de permisos y journaling); o selecciona <strong>APFS</strong> si es exclusivo de Mac o Time Machine.</li>\n  <li><strong>Actualiza firmware y verifica salud S.M.A.R.T.:</strong> consulta las utilidades oficiales (Samsung Magician, SanDisk Dashboard, Crucial Storage Executive o CrystalDiskInfo) para confirmar 0 sectores reasignados y firmware al día.</li>\n  <li><strong>Ejecuta una prueba de escritura real de 20–50 GB:</strong> confirma que la velocidad sostenida y la temperatura máxima concuerdan con la ficha técnica mientras aún estás dentro del periodo de devolución sencilla.</li>\n</ol>\n\n<h2 id=\"errores-frecuentes-compra\">Trampas frecuentes en fichas comerciales de SSD y HDD externos</h2>\n<p>El primer error costoso que observamos en consultas de soporte es caer en «discos externos de 8 TB o 16 TB por 35 €» vendidos por marcas desconocidas en marketplaces: suelen ser pendrives falsificados con firmware manipulado que sobrescriben y destruyen tus archivos al superar los 32 o 64 GB reales. Adquirir siempre marcas consolidadas con garantía oficial elimina ese riesgo por completo.</p>\n<p>El segundo fallo frecuente es descuidar el factor de riesgo propio de esta categoría: montar discos SMR de escritorio en un RAID (provocan expulsiones y fallos al reconstruir) o confundir RAID con copia de seguridad. Por último, acostúmbrate a utilizar siempre la expulsión segura del sistema operativo antes de retirar el cable USB, especialmente en discos formateados en exFAT donde el caché de escritura pendiente puede corromper la tabla de asignación si se desconecta en caliente.</p>",
+  "toc": [
+    {
+      "id": "analisis-modelos-seleccionados",
+      "text": "Revisión individual: ventajas, límites y uso real de cada unidad"
+    },
+    {
+      "id": "velocidad-real-vs-marketing",
+      "text": "Interfaces USB, ancho de banda efectivo y arquitectura interna"
+    },
+    {
+      "id": "guia-compra-hardware",
+      "text": "Manual práctico de selección: capacidad, durabilidad y relación €/TB"
+    },
+    {
+      "id": "compatibilidad-formato-inicial",
+      "text": "Puesta en marcha paso a paso en Windows, macOS y dispositivos externos"
+    },
+    {
+      "id": "errores-frecuentes-compra",
+      "text": "Trampas frecuentes en fichas comerciales de SSD y HDD externos"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuál es la mejor opción calidad-precio en synology diskstation ds923+ vs synology diskstation ds1522+?",
+      "a": "Si buscas máxima fiabilidad equilibrada para el día a día, Synology DiskStation DS224+ (2 Bahías · Intel Celeron · DSM) ofrece el mejor balance global entre velocidad sostenida y durabilidad; si priorizas ajustar presupuesto sin renunciar a rendimiento real, WD Red Plus (4 TB / 8 TB / 12 TB — 100% CMR para NAS) es la alternativa más competitiva."
+    },
+    {
+      "q": "¿Qué formato debo usar para compatibilidad entre Windows y Mac en servidor nas doméstico y discos cmr para copias 3-2-1?",
+      "a": "Para leer y escribir sin instalar programas adicionales en Windows y macOS a la vez, formatea la unidad en exFAT con esquema de partición GPT. Si el disco se usará exclusivamente en un solo sistema, NTFS (Windows) o APFS (macOS) añaden registro transaccional (journaling) más resistente frente a cortes eléctricos."
+    },
+    {
+      "q": "¿Por qué la capacidad útil en mi PC o Mac es menor a los TB indicados en la caja?",
+      "a": "Los fabricantes calculan 1 TB en base decimal (1.000 millones de bytes por GB), mientras Windows y herramientas técnicas miden en base binaria (1.024). Por eso un disco de 1 TB muestra ~931 GB útiles, uno de 2 TB ~1,81 TB y uno de 4 TB ~3,63 TB reales: es completamente normal."
+    }
+  ],
+  "words": 2654,
+  "readingMinutes": 13,
+  "indexable": false
+}

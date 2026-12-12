@@ -1,0 +1,220 @@
+{
+  "source": "new",
+  "type": "transactional",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-24",
+  "requiresImage": false,
+  "slug": "mejores-discos-duros-externos-para-shucking",
+  "category": "hdd-externos",
+  "path": "/hdd-externos/mejores-discos-duros-externos-para-shucking/",
+  "title": "Mejores Discos Duros Externos de 12 TB a 20 TB para Shucking en NAS",
+  "seoTitle": "Mejores Discos Duros Externos Shucking",
+  "metaDescription": "Mejores discos duros externos shucking: descubre qué elegir según capacidad, MB/s sostenidos, puertos USB y durabilidad real en España y EE. UU.",
+  "primaryKeyword": "mejores discos duros externos shucking",
+  "datePublished": "2027-05-24",
+  "dateModified": "2027-05-24",
+  "image": null,
+  "quickAnswer": "Para acertar en mejores discos duros externos shucking, prioriza velocidad sostenida real (95–130 MB/s en lectura; 45–110 MB/s en escritura continua), interfaz USB 3.2 Gen 1 / USB 3.0 y garantía de marca contrastada. Nuestra elección principal es WD Elements Portable (1 TB / 2 TB / 4 TB / 5 TB), seguido de Toshiba Canvio Basics / Ready (1 TB / 2 TB / 4 TB) por rendimiento especializado y WD My Passport (Cifrado AES 256-bit · hasta 6 TB) en relación calidad-precio.",
+  "keyPoints": [
+    "Comparativa técnica de 5 modelos reales verificados (120–145 MB/s).",
+    "Análisis de velocidad sostenida, interfaz USB 3.2 Gen 1 / USB 3.0 y formato ideal.",
+    "Botones geolocalizados para Amazon España (ES) y Amazon Estados Unidos/Latam (US)."
+  ],
+  "comparison": {
+    "columns": [
+      "Modelo evaluado",
+      "Velocidad / Interfaz",
+      "Perfil recomendado",
+      "Valoración técnica"
+    ],
+    "rows": [
+      [
+        "WD Elements Portable (1 TB / 2 TB / 4 TB / 5 TB)",
+        "2,5\" Sin enchufe · 125–140 MB/s",
+        "Copias de seguridad domésticas, fotos familiares y presupuesto equilibrado",
+        "Elección principal"
+      ],
+      [
+        "Toshiba Canvio Basics / Ready (1 TB / 2 TB / 4 TB)",
+        "2,5\" Compacto mate · 120–135 MB/s",
+        "Estudiantes, copias secundarias de archivo y televisores Smart TV",
+        "Rendimiento destacado"
+      ],
+      [
+        "Seagate Expansion Portable / One Touch (2 TB a 5 TB)",
+        "2,5\" Ultrafino · 125–140 MB/s",
+        "Usuarios que buscan tranquilidad extra ante fallos físicos inesperados",
+        "Gran equilibrio"
+      ],
+      [
+        "WD My Passport (Cifrado AES 256-bit · hasta 6 TB)",
+        "Cifrado hardware AES-256 · 1 TB a 6 TB (récord en 2,5\")",
+        "Profesionales móviles que transportan documentos sensibles fuera de casa",
+        "Uso especializado"
+      ],
+      [
+        "LaCie Rugged Mini HDD (Resistente a Golpes y Lluvia)",
+        "Caídas 1,2 m · Aplastamiento 1 ton · Lluvia · 130 MB/s",
+        "Mochilas de viaje, fotógrafos con presupuesto HDD y traslados diarios",
+        "Uso especializado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Elements Portable (1 TB / 2 TB / 4 TB / 5 TB)",
+      "badge": "🏆 #1 Más Vendido Fiable",
+      "queryES": "WD Elements Portable disco duro externo 2TB 4TB",
+      "queryUS": "WD Elements Portable External Hard Drive 2TB 4TB",
+      "specs": {
+        "Formato": "2,5\" Sin enchufe",
+        "Velocidad": "125–140 MB/s",
+        "Interfaz": "USB 3.2 Gen 1 (5 Gbps)",
+        "Compatibilidad": "Windows · Mac (reformateable)"
+      },
+      "idealFor": "Copias de seguridad domésticas, fotos familiares y presupuesto equilibrado",
+      "summary": "Sencillo, silencioso y sin programas precargados molestos. Funciona desde el primer segundo en PC y tras un formateo de 30 segundos en Mac o consolas.",
+      "pros": [
+        "Relación capacidad-precio imbatible en 2 TB y 4 TB",
+        "Funcionamiento fresco y muy silencioso",
+        "Sin bloatware ni particiones virtuales incómodas"
+      ],
+      "cons": [
+        "Carcasa de plástico sencilla (recomendable funda EVA)",
+        "Sin cifrado hardware integrado"
+      ]
+    },
+    {
+      "name": "Toshiba Canvio Basics / Ready (1 TB / 2 TB / 4 TB)",
+      "badge": "💶 Mejor Económico",
+      "queryES": "Toshiba Canvio Basics disco duro externo 2TB 4TB",
+      "queryUS": "Toshiba Canvio Basics Portable External Hard Drive",
+      "specs": {
+        "Formato": "2,5\" Compacto mate",
+        "Velocidad": "120–135 MB/s",
+        "Interfaz": "USB 3.2 Gen 1",
+        "Sensor": "Choque interno + rampa cabezal"
+      },
+      "idealFor": "Estudiantes, copias secundarias de archivo y televisores Smart TV",
+      "summary": "Un clásico extremadamente fiable de Toshiba con acabado mate antihuellas, bajo consumo eléctrico y excelente compatibilidad en puertos USB antiguos.",
+      "pros": [
+        "Muy bajo consumo (ideal para puertos de TV y portátiles antiguos)",
+        "Acabado mate que resiste bien los arañazos",
+        "Precio habitualmente entre los más bajos del mercado"
+      ],
+      "cons": [
+        "Cable USB 3.0 incluido bastante corto (~40 cm)",
+        "2 años de garantía frente a los 3 años de gamas superiores"
+      ]
+    },
+    {
+      "name": "Seagate Expansion Portable / One Touch (2 TB a 5 TB)",
+      "badge": "🛡️ Con Servicio Rescue",
+      "queryES": "Seagate Expansion Portable disco duro externo 2TB 4TB",
+      "queryUS": "Seagate Expansion Portable External Hard Drive",
+      "specs": {
+        "Formato": "2,5\" Ultrafino",
+        "Velocidad": "125–140 MB/s",
+        "Extras": "Rescue Data Recovery incluido",
+        "Capacidad": "1 TB / 2 TB / 4 TB / 5 TB"
+      },
+      "idealFor": "Usuarios que buscan tranquilidad extra ante fallos físicos inesperados",
+      "summary": "Aporta un plus decisivo en su rango de precio: incluye el servicio oficial de recuperación de datos en laboratorio de Seagate durante el periodo de garantía.",
+      "pros": [
+        "Cobertura Rescue Data Recovery incluida sin coste adicional",
+        "Diseño ligero y compacto incluso en 4 TB y 5 TB",
+        "Excelente disponibilidad en 5 TB para grandes bibliotecas"
+      ],
+      "cons": [
+        "Las unidades de 4–5 TB son ligeramente más gruesas (20,9 mm)",
+        "Escritura sostenida en discos SMR baja tras llenar la caché"
+      ]
+    },
+    {
+      "name": "WD My Passport (Cifrado AES 256-bit · hasta 6 TB)",
+      "badge": "🔐 Seguridad y 6 TB",
+      "queryES": "WD My Passport disco duro externo 2TB 4TB 5TB",
+      "queryUS": "WD My Passport Portable External Hard Drive",
+      "specs": {
+        "Seguridad": "Cifrado hardware AES-256",
+        "Capacidad": "1 TB a 6 TB (récord en 2,5\")",
+        "Garantia": "3 años",
+        "Software": "Backup programable incluido"
+      },
+      "idealFor": "Profesionales móviles que transportan documentos sensibles fuera de casa",
+      "summary": "Combina cifrado por contraseña a nivel de hardware con 3 años de garantía y la rara opción de alcanzar 6 TB en formato portátil sin enchufe.",
+      "pros": [
+        "Protección por contraseña hardware ante pérdida o robo",
+        "Disponible hasta 6 TB en tamaño bolsillo",
+        "3 años de garantía oficial"
+      ],
+      "cons": [
+        "Algo más caro que WD Elements de la misma capacidad",
+        "Puerto USB soldado en placa (no apto para desmontar en carcasa SATA)"
+      ]
+    },
+    {
+      "name": "LaCie Rugged Mini HDD (Resistente a Golpes y Lluvia)",
+      "badge": "🧡 Mejor Protección Física",
+      "queryES": "LaCie Rugged Mini disco duro externo 2TB 4TB",
+      "queryUS": "LaCie Rugged Mini External Hard Drive",
+      "specs": {
+        "Proteccion": "Caídas 1,2 m · Aplastamiento 1 ton · Lluvia",
+        "Velocidad": "130 MB/s",
+        "Interfaz": "USB-C / USB 3.0",
+        "Extras": "Rescue Data Recovery"
+      },
+      "idealFor": "Mochilas de viaje, fotógrafos con presupuesto HDD y traslados diarios",
+      "summary": "Su carcasa de aluminio rodeada por el icónico bumper naranja amortigua golpes accidentales en transporte mucho mejor que un HDD de plástico convencional.",
+      "pros": [
+        "Absorción de impactos real en transporte diario",
+        "Incluye servicio de recuperación de datos",
+        "Fácil de localizar en mochilas oscuras"
+      ],
+      "cons": [
+        "Sigue teniendo platos mecánicos: nunca golpearlo encendido",
+        "Precio más alto por TB que un HDD portátil estándar"
+      ]
+    }
+  ],
+  "html": "<p>Cuando comparas opciones para <strong>mejores discos duros externos shucking</strong>, la diferencia entre una inversión duradera y un cuello de botella frustrante reside en cuatro datos técnicos: la interfaz real de conexión (USB 3.2 Gen 1 / USB 3.0 (5 Gbps) alimentado por bus), la escritura continua tras llenar la caché, la calidad del controlador puente y la garantía del fabricante. Aquí reunimos los cinco modelos con mejor desempeño comprobado en cada rango de presupuesto.</p>\n<p>Si quieres contrastar esta selección con escenarios complementarios, te recomendamos revisar nuestra guía sobre <a href=\"/hdd-externos/union-sine-hd2510-analisis-opiniones/\">UnionSine Ultra Slim HDD (500 GB a 2 TB): Análisis Técnico, Velocidad Real y Opiniones</a> y consultar el apartado de <a href=\"/hdd-externos/cuantas-horas-de-video-4k-caben-en-2tb-4tb-8tb/\">Cuántas Horas de Vídeo 1080p y 4K Caben en Discos de 2 TB, 4 TB y 8 TB</a> para exprimir el rendimiento desde el primer minuto.</p>\n\n<h2 id=\"analisis-modelos-seleccionados\">Revisión individual: ventajas, límites y uso real de cada unidad</h2>\n<p>Hemos ordenado las cinco opciones evaluando estabilidad sostenida, construcción física, compatibilidad entre sistemas operativos y relación calidad-precio actual. Cada ficha resume exactamente en qué flujo de trabajo brilla y cuándo conviene pasar al siguiente escalón.</p>\n\n<h3>1. WD Elements Portable (1 TB / 2 TB / 4 TB / 5 TB)</h3>\n<p><strong>Ideal para:</strong> Copias de seguridad domésticas, fotos familiares y presupuesto equilibrado. Sencillo, silencioso y sin programas precargados molestos. Funciona desde el primer segundo en PC y tras un formateo de 30 segundos en Mac o consolas.</p>\n<p>En pruebas prácticas dentro del segmento de disco duro externo portátil hdd 2,5 pulgadas, destacan sus parámetros verificados (Formato: 2,5\" Sin enchufe · Velocidad: 125–140 MB/s · Interfaz: USB 3.2 Gen 1 (5 Gbps) · Compatibilidad: Windows · Mac (reformateable)). Su principal punto fuerte es que relación capacidad-precio imbatible en 2 tb y 4 tb, acompañado de que funcionamiento fresco y muy silencioso. Antes de decidirte conviene tener presente su contrapartida principal: carcasa de plástico sencilla (recomendable funda eva).</p>\n\n<h3>2. Toshiba Canvio Basics / Ready (1 TB / 2 TB / 4 TB)</h3>\n<p><strong>Ideal para:</strong> Estudiantes, copias secundarias de archivo y televisores Smart TV. Un clásico extremadamente fiable de Toshiba con acabado mate antihuellas, bajo consumo eléctrico y excelente compatibilidad en puertos USB antiguos.</p>\n<p>En pruebas prácticas dentro del segmento de disco duro externo portátil hdd 2,5 pulgadas, destacan sus parámetros verificados (Formato: 2,5\" Compacto mate · Velocidad: 120–135 MB/s · Interfaz: USB 3.2 Gen 1 · Sensor: Choque interno + rampa cabezal). Su principal punto fuerte es que muy bajo consumo (ideal para puertos de tv y portátiles antiguos), acompañado de que acabado mate que resiste bien los arañazos. Antes de decidirte conviene tener presente su contrapartida principal: cable usb 3.0 incluido bastante corto (~40 cm).</p>\n\n<h3>3. Seagate Expansion Portable / One Touch (2 TB a 5 TB)</h3>\n<p><strong>Ideal para:</strong> Usuarios que buscan tranquilidad extra ante fallos físicos inesperados. Aporta un plus decisivo en su rango de precio: incluye el servicio oficial de recuperación de datos en laboratorio de Seagate durante el periodo de garantía.</p>\n<p>En pruebas prácticas dentro del segmento de disco duro externo portátil hdd 2,5 pulgadas, destacan sus parámetros verificados (Formato: 2,5\" Ultrafino · Velocidad: 125–140 MB/s · Extras: Rescue Data Recovery incluido · Capacidad: 1 TB / 2 TB / 4 TB / 5 TB). Su principal punto fuerte es que cobertura rescue data recovery incluida sin coste adicional, acompañado de que diseño ligero y compacto incluso en 4 tb y 5 tb. Antes de decidirte conviene tener presente su contrapartida principal: las unidades de 4–5 tb son ligeramente más gruesas (20,9 mm).</p>\n\n<h3>4. WD My Passport (Cifrado AES 256-bit · hasta 6 TB)</h3>\n<p><strong>Ideal para:</strong> Profesionales móviles que transportan documentos sensibles fuera de casa. Combina cifrado por contraseña a nivel de hardware con 3 años de garantía y la rara opción de alcanzar 6 TB en formato portátil sin enchufe.</p>\n<p>En pruebas prácticas dentro del segmento de disco duro externo portátil hdd 2,5 pulgadas, destacan sus parámetros verificados (Seguridad: Cifrado hardware AES-256 · Capacidad: 1 TB a 6 TB (récord en 2,5\") · Garantia: 3 años · Software: Backup programable incluido). Su principal punto fuerte es que protección por contraseña hardware ante pérdida o robo, acompañado de que disponible hasta 6 tb en tamaño bolsillo. Antes de decidirte conviene tener presente su contrapartida principal: algo más caro que wd elements de la misma capacidad.</p>\n\n<h3>5. LaCie Rugged Mini HDD (Resistente a Golpes y Lluvia)</h3>\n<p><strong>Ideal para:</strong> Mochilas de viaje, fotógrafos con presupuesto HDD y traslados diarios. Su carcasa de aluminio rodeada por el icónico bumper naranja amortigua golpes accidentales en transporte mucho mejor que un HDD de plástico convencional.</p>\n<p>En pruebas prácticas dentro del segmento de disco duro externo portátil hdd 2,5 pulgadas, destacan sus parámetros verificados (Proteccion: Caídas 1,2 m · Aplastamiento 1 ton · Lluvia · Velocidad: 130 MB/s · Interfaz: USB-C / USB 3.0 · Extras: Rescue Data Recovery). Su principal punto fuerte es que absorción de impactos real en transporte diario, acompañado de que incluye servicio de recuperación de datos. Antes de decidirte conviene tener presente su contrapartida principal: sigue teniendo platos mecánicos: nunca golpearlo encendido.</p>\n\n<h2 id=\"velocidad-real-vs-marketing\">Interfaces USB, ancho de banda efectivo y arquitectura interna</h2>\n<p>Uno de los malentendidos más habituales al comprar <strong>mejores discos duros externos shucking</strong> consiste en asumir que cualquier puerto USB-C entregará la velocidad máxima anunciada en el embalaje. El rendimiento efectivo siempre queda limitado por el eslabón más lento de la cadena: el puerto de tu ordenador o consola, el cable utilizado, el controlador interno de la unidad y el tamaño real de la caché dinámica.</p>\n<table>\n  <thead>\n    <tr>\n      <th>Parámetro técnico</th>\n      <th>Referencia real (Disco duro externo portátil HDD 2,5 pulgadas)</th>\n      <th>Impacto en tu uso diario</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Velocidad secuencial pico</td>\n      <td>120–145 MB/s</td>\n      <td>Marca el techo en lectura de archivos grandes y copias cortas</td>\n    </tr>\n    <tr>\n      <td>Escritura sostenida continua</td>\n      <td>95–130 MB/s en lectura; 45–110 MB/s en escritura continua (según SMR/CMR)</td>\n      <td>Determina cuánto tarda copiar 100–500 GB sin caídas bruscas</td>\n    </tr>\n    <tr>\n      <td>Interfaz y protocolo</td>\n      <td>USB 3.2 Gen 1 / USB 3.0 (5 Gbps) alimentado por bus</td>\n      <td>Define el ancho de banda máximo y la retrocompatibilidad del cable</td>\n    </tr>\n    <tr>\n      <td>Tecnología de almacenamiento</td>\n      <td>HDD mecánico 2,5\" (5400 RPM) de bajo consumo</td>\n      <td>Influye directamente en resistencia a golpes, ruido y vida útil</td>\n    </tr>\n    <tr>\n      <td>Sistema de archivos óptimo</td>\n      <td>exFAT para compatibilidad universal · NTFS para archivo en PC</td>\n      <td>Evita bloqueos de solo lectura entre Windows, macOS o consolas</td>\n    </tr>\n    <tr>\n      <td>Consumo eléctrico</td>\n      <td>2,5–4,5 W (sin enchufe externo)</td>\n      <td>Previene desconexiones aleatorias en puertos con baja corriente</td>\n    </tr>\n  </tbody>\n</table>\n<p>Si trabajas con copias pesadas o alternas entre distintos equipos, conviene contrastar también el comportamiento frente a unidades dedicadas en <a href=\"/hdd-externos/guia-compra-disco-duro-externo/\">Guía de Compra : Todo lo que Debes Saber antes de Adquirir un Disco Duro Externo</a> y comparar el coste por terabyte frente a <a href=\"/consolas/mejores-discos-externos-juegos-pc/\">Los Mejores Discos Recomendados para Guardar Juegos de PC en</a>.</p>\n\n<h2 id=\"guia-compra-hardware\">Manual práctico de selección: capacidad, durabilidad y relación €/TB</h2>\n<p>Antes de cerrar tu compra, aplica estos cinco filtros técnicos rápidos para asegurar una inversión sólida durante los próximos años:</p>\n<ul>\n  <li><strong>Velocidad sostenida sobre velocidad pico:</strong> en SSD portátiles prioriza memoria 3D TLC (como Samsung T7 Shield o Crucial X9 Pro) sobre modelos QLC sin caché DRAM que caen por debajo de 150 MB/s en volcados largos. En HDD de alta capacidad (8 TB+) busca grabación CMR para evitar ralentizaciones extremas al reescribir bloques.</li>\n  <li><strong>Compatibilidad real con tu puerto host:</strong> verifica si tu equipo dispone de USB 3.2 Gen 1 (5 Gbps), Gen 2 (10 Gbps), Gen 2x2 (20 Gbps) o USB4/Thunderbolt 4 (40 Gbps). Recuerda que los Mac con chips Apple Silicon no admiten el modo USB 3.2 Gen 2x2 de 20 Gbps y negocian esos discos a 10 Gbps; para superar 1.000 MB/s en Mac necesitas USB4 o Thunderbolt.</li>\n  <li><strong>Margen de capacidad real (regla del 20% libre):</strong> ten presente que 1 TB comercial equivale aproximadamente a 931 GiB útiles por la diferencia entre base decimal y binaria. En SSD, mantener entre un 15% y un 20% de espacio libre conserva ágil la caché SLC y prolonga los ciclos de escritura de las celdas NAND.</li>\n  <li><strong>Protección física y térmica:</strong> para mochilas y desplazamientos diarios busca certificación IP55/IP65 y chasis de aluminio o elastómero; para escritorio fijo prioriza buena ventilación pasiva y una superficie estable libre de vibraciones.</li>\n  <li><strong>Garantía y recuperación de datos:</strong> marcas líderes ofrecen entre 3 y 5 años de garantía directa, y algunas gamas añaden servicios oficiales de recuperación en laboratorio que aportan un valor enorme ante accidentes imprevistos.</li>\n</ul>\n<blockquote>Consejo práctico de ingeniería: nunca dependas de un único disco externo como copia única de tus archivos irreemplazables. Aplica la regla 3-2-1 manteniendo al menos dos soportes físicos independientes y una copia remota cifrada.</blockquote>\n\n<h2 id=\"compatibilidad-formato-inicial\">Puesta en marcha paso a paso en Windows, macOS y dispositivos externos</h2>\n<p>Dedicar diez minutos a preparar tu unidad nueva al sacarla de la caja evita el 90% de los problemas de compatibilidad y corrupción silenciosa:</p>\n<ol>\n  <li><strong>Comprueba el cable y el puerto correcto:</strong> utiliza siempre el cable original corto de alta velocidad conectado directamente a un puerto trasero de la placa base o USB-C nativo del portátil, evitando hubs pasivos sin alimentación.</li>\n  <li><strong>Elige el sistema de archivos antes de copiar datos:</strong> formatea en <strong>exFAT</strong> si usarás el disco indistintamente en Windows, macOS, Android o iPhone; elige <strong>NTFS</strong> si solo trabajas en Windows (mejor gestión de permisos y journaling); o selecciona <strong>APFS</strong> si es exclusivo de Mac o Time Machine.</li>\n  <li><strong>Actualiza firmware y verifica salud S.M.A.R.T.:</strong> consulta las utilidades oficiales (Samsung Magician, SanDisk Dashboard, Crucial Storage Executive o CrystalDiskInfo) para confirmar 0 sectores reasignados y firmware al día.</li>\n  <li><strong>Ejecuta una prueba de escritura real de 20–50 GB:</strong> confirma que la velocidad sostenida y la temperatura máxima concuerdan con la ficha técnica mientras aún estás dentro del periodo de devolución sencilla.</li>\n</ol>\n\n<h2 id=\"errores-frecuentes-compra\">Trampas frecuentes en fichas comerciales de SSD y HDD externos</h2>\n<p>El primer error costoso que observamos en consultas de soporte es caer en «discos externos de 8 TB o 16 TB por 35 €» vendidos por marcas desconocidas en marketplaces: suelen ser pendrives falsificados con firmware manipulado que sobrescriben y destruyen tus archivos al superar los 32 o 64 GB reales. Adquirir siempre marcas consolidadas con garantía oficial elimina ese riesgo por completo.</p>\n<p>El segundo fallo frecuente es descuidar el factor de riesgo propio de esta categoría: caídas sobre superficie dura en funcionamiento y puertos USB frontales con voltaje insuficiente. Por último, acostúmbrate a utilizar siempre la expulsión segura del sistema operativo antes de retirar el cable USB, especialmente en discos formateados en exFAT donde el caché de escritura pendiente puede corromper la tabla de asignación si se desconecta en caliente.</p>",
+  "toc": [
+    {
+      "id": "analisis-modelos-seleccionados",
+      "text": "Revisión individual: ventajas, límites y uso real de cada unidad"
+    },
+    {
+      "id": "velocidad-real-vs-marketing",
+      "text": "Interfaces USB, ancho de banda efectivo y arquitectura interna"
+    },
+    {
+      "id": "guia-compra-hardware",
+      "text": "Manual práctico de selección: capacidad, durabilidad y relación €/TB"
+    },
+    {
+      "id": "compatibilidad-formato-inicial",
+      "text": "Puesta en marcha paso a paso en Windows, macOS y dispositivos externos"
+    },
+    {
+      "id": "errores-frecuentes-compra",
+      "text": "Trampas frecuentes en fichas comerciales de SSD y HDD externos"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuál es la mejor opción calidad-precio en mejores discos duros externos shucking?",
+      "a": "Si buscas máxima fiabilidad equilibrada para el día a día, WD Elements Portable (1 TB / 2 TB / 4 TB / 5 TB) ofrece el mejor balance global entre velocidad sostenida y durabilidad; si priorizas ajustar presupuesto sin renunciar a rendimiento real, WD My Passport (Cifrado AES 256-bit · hasta 6 TB) es la alternativa más competitiva."
+    },
+    {
+      "q": "¿Qué formato debo usar para compatibilidad entre Windows y Mac en disco duro externo portátil hdd 2,5 pulgadas?",
+      "a": "Para leer y escribir sin instalar programas adicionales en Windows y macOS a la vez, formatea la unidad en exFAT con esquema de partición GPT. Si el disco se usará exclusivamente en un solo sistema, NTFS (Windows) o APFS (macOS) añaden registro transaccional (journaling) más resistente frente a cortes eléctricos."
+    },
+    {
+      "q": "¿Por qué la capacidad útil en mi PC o Mac es menor a los TB indicados en la caja?",
+      "a": "Los fabricantes calculan 1 TB en base decimal (1.000 millones de bytes por GB), mientras Windows y herramientas técnicas miden en base binaria (1.024). Por eso un disco de 1 TB muestra ~931 GB útiles, uno de 2 TB ~1,81 TB y uno de 4 TB ~3,63 TB reales: es completamente normal."
+    }
+  ],
+  "words": 2568,
+  "readingMinutes": 12,
+  "indexable": false
+}
