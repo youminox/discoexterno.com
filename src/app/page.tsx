@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -14,8 +15,35 @@ import {
   getPublishedArticles,
   getPublishedByCategory,
 } from "@/lib/content";
+import { SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
+
+export const metadata: Metadata = {
+  alternates: { canonical: `${SITE_URL}/` },
+  openGraph: {
+    type: "website",
+    locale: "es_ES",
+    url: `${SITE_URL}/`,
+    siteName: SITE_NAME,
+    title: `${SITE_NAME} — Guías Técnicas y Comparativas de Almacenamiento Externo`,
+    description: SITE_TAGLINE,
+    images: [
+      {
+        url: `${SITE_URL}/img/og-default.webp`,
+        width: 1200,
+        height: 675,
+        alt: `${SITE_NAME} — SSD Externos, HDD, Consolas, Mac y NAS`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${SITE_NAME} — SSD Externos, Discos Duros HDD, Consolas y NAS`,
+    description: SITE_TAGLINE,
+    images: [`${SITE_URL}/img/og-default.webp`],
+  },
+};
 
 export default function HomePage() {
   const categories = getCategories();

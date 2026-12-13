@@ -2,9 +2,9 @@
   "auditedAt": "2026-12-12",
   "total": 471,
   "counts": {
-    "keep_and_boost": 23,
+    "keep_and_boost": 22,
     "change_url_301": 40,
-    "merge_301": 61,
+    "merge_301": 62,
     "delete_prune": 347
   },
   "categoryDecisions": [
@@ -973,14 +973,14 @@
       "type": "post",
       "wpCategory": "consolas",
       "sourcePath": "/consolas/que-formato-soporta-ps4/",
-      "action": "keep_and_boost",
-      "status": 200,
-      "targetPath": "/consolas/que-formato-soporta-ps4/",
+      "action": "merge_301",
+      "status": 301,
+      "targetPath": "/consolas/que-formato-necesita-un-disco-duro-para-ps4/",
       "targetHub": "consolas",
       "clicks": 3,
       "impressions": 573,
       "position": 12.2,
-      "reason": "3 clics y 573 imp. en GSC (pos. 12.2) — formatos multimedia y USB soportados"
+      "reason": "Consolida canibalización de formato USB/HDD en PS4 (573 imp., pos. 12.2) hacia pilar principal"
     },
     {
       "id": "147",

@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ArticleCard from "@/components/ArticleCard";
 import Pagination from "@/components/Pagination";
+import AdSenseUnit from "@/components/AdSenseUnit";
 import { getCategories, getCategory, getCategoryPageSlice } from "@/lib/content";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -32,6 +33,13 @@ export async function generateMetadata({
       url: canonical,
       title: `${cat.name} | ${SITE_NAME}`,
       description: cat.intro,
+      images: [{ url: `${SITE_URL}/img/og-default.webp`, width: 1200, height: 675, alt: cat.name }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${cat.name} | ${SITE_NAME}`,
+      description: cat.intro,
+      images: [`${SITE_URL}/img/og-default.webp`],
     },
   };
 }
@@ -74,6 +82,7 @@ export default async function CategoryHubPage({
                 <ArticleCard key={art.path} article={art} categoryName={cat.short} />
               ))}
             </div>
+            <AdSenseUnit slot="5366266691" format="auto" className="my-10 overflow-hidden" />
             <Pagination basePath={`/${cat.slug}/`} currentPage={currentPage} totalPages={totalPages} />
           </div>
         </section>

@@ -50,8 +50,11 @@ const survivingPaths = decisions
   .filter((d) => d.type === "post" && (d.action === "keep_and_boost" || d.action === "change_url_301"))
   .map((d) => d.targetPath);
 
-if (survivingPaths.length !== 58) {
-  throw new Error(`Expected 58 surviving WP articles, got ${survivingPaths.length}`);
+const expectedSurviving = 57;
+if (survivingPaths.length !== expectedSurviving || wpFiles.size !== expectedSurviving) {
+  throw new Error(
+    `Expected ${expectedSurviving} surviving WP articles, got decisions=${survivingPaths.length}, files=${wpFiles.size}`
+  );
 }
 
 let missingDocs = 0;

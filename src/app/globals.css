@@ -312,3 +312,7 @@
     animation: none !important;
   }
 }
+
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}

@@ -688,5 +688,10 @@
     "source": "/trucos/",
     "destination": "/formateo-y-soluciones/",
     "reason": "Hub legacy /trucos/"
+  },
+  {
+    "source": "/consolas/que-formato-soporta-ps4/",
+    "destination": "/consolas/que-formato-necesita-un-disco-duro-para-ps4/",
+    "reason": "merge_301"
   }
 ]

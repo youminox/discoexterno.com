@@ -7,6 +7,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import ClientEffects from "@/components/ClientEffects";
 import ArticleCard from "@/components/ArticleCard";
 import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
+import AdSenseUnit from "@/components/AdSenseUnit";
 import OpenChatButton from "@/components/OpenChatButton";
 import {
   formatDateEs,
@@ -39,7 +40,7 @@ export default function ArticleLayout({
       "@id": `${url}#article`,
       headline: article.title,
       description: article.metaDescription,
-      ...(hasImage && article.image ? { image: `${SITE_URL}${article.image.src}` } : {}),
+      image: hasImage && article.image ? `${SITE_URL}${article.image.src}` : `${SITE_URL}/img/og-default.webp`,
       inLanguage: "es",
       datePublished: article.datePublished,
       dateModified: article.dateModified,
@@ -225,6 +226,9 @@ export default function ArticleLayout({
             {/* Inline Top Amazon Card */}
             {products.length > 0 && <AmazonAffiliateBox variant="inline" products={products} />}
 
+            {/* High-Viewability Verified In-Article AdSense Unit (5970091293) */}
+            {published && <AdSenseUnit slot="5970091293" format="in-article" />}
+
             {/* Main Article HTML Body */}
             <div className="prose-de" dangerouslySetInnerHTML={{ __html: article.html }} />
 
@@ -251,6 +255,9 @@ export default function ArticleLayout({
                 products={products}
               />
             )}
+
+            {/* Verified Responsive Display AdSense Unit (5366266691) in High Dwell-Time Zone */}
+            {published && <AdSenseUnit slot="5366266691" format="auto" />}
 
             {/* Collapsible FAQs */}
             {article.faqs && article.faqs.length > 0 && (
@@ -347,7 +354,55 @@ export default function ArticleLayout({
             </div>
           </section>
         )}
+
+        {/* Internal Crawl-Accelerator Hub & Flagship Bridge */}
+        <section className="border-t border-[var(--line)] bg-white py-10">
+          <div className="wrap">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="font-display text-xs font-extrabold uppercase tracking-wider text-[#0369a1]">
+                Explorar Hubs y Comparativas Clave
+              </p>
+              <Link href="/" className="text-xs font-bold text-[#0284c7] hover:underline">
+                Calculadora de Capacidad y Formato →
+              </Link>
+            </div>
+            <div className="mt-3.5 flex flex-wrap gap-2">
+              {[
+                { href: "/ssd-externos/", label: "⚡ SSD Externos" },
+                { href: "/hdd-externos/", label: "💾 HDD Externos" },
+                { href: "/consolas/", label: "🎮 Consolas PS5/PS4/Xbox" },
+                { href: "/mac-y-creadores/", label: "🎬 Mac y Creadores" },
+                { href: "/carcasas-y-docking/", label: "🔌 Carcasas NVMe" },
+                { href: "/nas-y-backups/", label: "🛡️ NAS y Backups" },
+                { href: "/formateo-y-soluciones/", label: "🛠️ Formateo y Errores" },
+              ].map((hub) => (
+                <Link
+                  key={hub.href}
+                  href={hub.href}
+                  className="rounded-full border border-[var(--line)] bg-[#f8fafc] px-3 py-1 text-xs font-bold text-[#0b1220] transition hover:border-[#0284c7] hover:bg-[#f0f7ff] hover:text-[#0284c7]"
+                >
+                  {hub.label}
+                </Link>
+              ))}
+            </div>
+            <div className="mt-4 grid gap-2 text-xs sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                { href: "/ssd-externos/mejores-ssd-externos-portatiles-calidad-precio/", label: "Mejores SSD Externos Portátiles Calidad-Precio" },
+                { href: "/ssd-externos/mejores-ssd-externos-usb4-thunderbolt-4/", label: "Mejores SSD Externos USB4 y Thunderbolt 4 (40 Gbps)" },
+                { href: "/hdd-externos/mejores-discos-duros-externos-4tb-y-5tb-portatiles/", label: "Mejores Discos Duros Externos de 4 TB y 5 TB" },
+                { href: "/consolas/mejores-discos-duros-y-ssd-externos-para-ps5/", label: "Mejores Discos Duros y SSD Externos para PS5" },
+                { href: "/mac-y-creadores/mejores-ssd-externos-magsafe-prores-4k-iphone-pro/", label: "Mejores SSD MagSafe para ProRes 4K en iPhone Pro" },
+                { href: "/nas-y-backups/mejores-servidores-nas-domesticos-2-y-4-bahias/", label: "Mejores Servidores NAS Domésticos de 2 y 4 Bahías" },
+              ].map((g) => (
+                <Link key={g.href} href={g.href} className="font-semibold text-[#334155] hover:text-[#0284c7] hover:underline">
+                  → {g.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
       </main>
+      {isTransactional && products.length > 0 && <AmazonAffiliateBox variant="mobile-sticky" products={products} />}
       <Footer />
       <ClientEffects />
     </>

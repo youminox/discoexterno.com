@@ -3,6 +3,9 @@ import { Inter, Outfit } from "next/font/google";
 import "./globals.css";
 import { ADSENSE_CLIENT, LEGAL_EMAIL, LEGAL_OWNER, SITE_LANG, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 import ChatWidgetLoader from "@/components/ChatWidgetLoader";
+import AdBlockingRecovery from "@/components/AdBlockingRecovery";
+
+const OG_DEFAULT_IMAGE = `${SITE_URL}/img/og-default.webp`;
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -32,10 +35,31 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: `${SITE_NAME} — Guías Técnicas y Comparativas de Almacenamiento Externo`,
     description: SITE_TAGLINE,
+    images: [
+      {
+        url: OG_DEFAULT_IMAGE,
+        width: 1200,
+        height: 675,
+        alt: `${SITE_NAME} — Guías y Comparativas de Almacenamiento Externo`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${SITE_NAME} — SSD Externos, Discos Duros HDD, Consolas y NAS`,
+    description: SITE_TAGLINE,
+    images: [OG_DEFAULT_IMAGE],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 };
 
@@ -84,6 +108,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="antialiased">
         {children}
         <ChatWidgetLoader />
+        <AdBlockingRecovery />
       </body>
     </html>
   );

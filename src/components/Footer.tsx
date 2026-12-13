@@ -11,6 +11,15 @@ const SILO_LINKS = [
   { href: "/formateo-y-soluciones/", label: "Formateo y Solución de Errores" },
 ];
 
+const FLAGSHIP_LINKS = [
+  { href: "/ssd-externos/mejores-ssd-externos-portatiles-calidad-precio/", label: "Mejores SSD Externos Portátiles" },
+  { href: "/ssd-externos/mejores-ssd-externos-usb4-thunderbolt-4/", label: "Mejores SSD USB4 y Thunderbolt 4" },
+  { href: "/hdd-externos/mejores-discos-duros-externos-4tb-y-5tb-portatiles/", label: "Discos Externos de 4 TB y 5 TB" },
+  { href: "/consolas/mejores-discos-duros-y-ssd-externos-para-ps5/", label: "Discos y SSD Externos para PS5" },
+  { href: "/mac-y-creadores/mejores-ssd-externos-magsafe-prores-4k-iphone-pro/", label: "SSD MagSafe ProRes 4K iPhone Pro" },
+  { href: "/nas-y-backups/mejores-servidores-nas-domesticos-2-y-4-bahias/", label: "Servidores NAS de 2 y 4 Bahías" },
+];
+
 const LEGAL_LINKS = [
   { href: "/sobre-nosotros/", label: "Sobre Nosotros y Metodología" },
   { href: "/aviso-afiliados-amazon/", label: "Aviso de Afiliados de Amazon" },
@@ -24,7 +33,7 @@ const LEGAL_LINKS = [
 export default function Footer() {
   return (
     <footer className="border-t border-slate-800 bg-[#060b14] text-slate-300">
-      <div className="wrap grid gap-10 py-14 md:grid-cols-3">
+      <div className="wrap grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
         <div>
           <Link href="/" className="inline-flex items-center gap-2.5 font-display text-xl font-extrabold text-white">
             <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-[#06b6d4] to-[#0284c7] text-base">
@@ -50,6 +59,21 @@ export default function Footer() {
           </h3>
           <ul className="mt-4 space-y-2.5 text-sm">
             {SILO_LINKS.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="text-slate-400 transition hover:text-[#38bdf8]">
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h3 className="font-display text-sm font-extrabold uppercase tracking-wider text-white">
+            Comparativas Destacadas
+          </h3>
+          <ul className="mt-4 space-y-2.5 text-sm">
+            {FLAGSHIP_LINKS.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className="text-slate-400 transition hover:text-[#38bdf8]">
                   {l.label}

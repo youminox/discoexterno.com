@@ -6,8 +6,9 @@ import {
   AMAZON_TAG_US,
   type AmazonStoreRegion,
   buildAmazonUrl,
-  detectUserAmazonRegion,
+  getStoredOrDetectedAmazonRegion,
   inferCategoryType,
+  setStoredAmazonRegion,
 } from "@/lib/amazon";
 
 export interface AffiliateCardItem {
@@ -26,7 +27,7 @@ export interface AffiliateCardItem {
 }
 
 interface AmazonAffiliateBoxProps {
-  variant: "inline" | "showcase" | "sidebar";
+  variant: "inline" | "showcase" | "sidebar" | "mobile-sticky";
   sectionTitle?: string;
   sectionSubtitle?: string;
   products: AffiliateCardItem[];
@@ -60,15 +61,75 @@ export default function AmazonAffiliateBox({
   products,
 }: AmazonAffiliateBoxProps) {
   const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [stickyVisible, setStickyVisible] = useState(false);
+  const [stickyDismissed, setStickyDismissed] = useState(false);
 
   useEffect(() => {
-    setRegion(detectUserAmazonRegion());
+    setRegion(getStoredOrDetectedAmazonRegion());
+    const onRegionChange = (e: Event) => {
+      const next = (e as CustomEvent<AmazonStoreRegion>).detail;
+      if (next === "ES" || next === "US") setRegion(next);
+    };
+    window.addEventListener("de-amz-region", onRegionChange);
+    return () => window.removeEventListener("de-amz-region", onRegionChange);
   }, []);
+
+  useEffect(() => {
+    if (variant !== "mobile-sticky") return;
+    const onScroll = () => setStickyVisible(window.scrollY > 360);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [variant]);
+
+  const chooseRegion = (r: AmazonStoreRegion) => {
+    setRegion(r);
+    setStoredAmazonRegion(r);
+  };
 
   if (!products || products.length === 0) return null;
 
   const storeName = region === "ES" ? "Amazon.es" : "Amazon.com";
   const activeTag = region === "ES" ? AMAZON_TAG_ES : AMAZON_TAG_US;
+
+  if (variant === "mobile-sticky") {
+    if (stickyDismissed) return null;
+    const primary = products[0];
+    const url = buildAmazonUrl(primary, region);
+    return (
+      <div
+        aria-label="Mejor oferta en Amazon"
+        className={`fixed inset-x-0 bottom-0 z-40 border-t border-sky-300/60 bg-[#060b14]/95 px-3.5 py-2.5 text-white shadow-2xl backdrop-blur-md transition-transform duration-300 lg:hidden ${
+          stickyVisible ? "translate-y-0" : "translate-y-full pointer-events-none"
+        }`}
+      >
+        <div className="mx-auto flex max-w-xl items-center justify-between gap-2.5">
+          <div className="min-w-0 flex-1">
+            <p className="text-[10px] font-extrabold uppercase tracking-wider text-[#67e8f9]">
+              {primary.badge || "🏆 #1 Recomendado"} · {storeName}
+            </p>
+            <p className="truncate font-display text-xs font-bold text-white">{primary.name}</p>
+          </div>
+          <a
+            href={url}
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+            className="shrink-0 rounded-full bg-gradient-to-r from-[#67e8f9] to-[#22d3ee] px-3.5 py-2 font-display text-xs font-extrabold text-[#06131f] shadow-sm"
+          >
+            Ver precio →
+          </a>
+          <button
+            type="button"
+            aria-label="Ocultar barra de oferta"
+            onClick={() => setStickyDismissed(true)}
+            className="grid h-7 w-7 shrink-0 cursor-pointer place-items-center rounded-full bg-white/10 text-xs text-slate-300 hover:bg-white/20"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+    );
+  }
 
   if (variant === "inline") {
     const primary = products[0];
@@ -86,7 +147,7 @@ export default function AmazonAffiliateBox({
             <span>Tienda:</span>
             <button
               type="button"
-              onClick={() => setRegion("ES")}
+              onClick={() => chooseRegion("ES")}
               className={`cursor-pointer rounded-full px-1.5 py-0.5 transition ${
                 region === "ES" ? "bg-[#0284c7] font-extrabold text-white" : "hover:text-sky-700"
               }`}
@@ -96,7 +157,7 @@ export default function AmazonAffiliateBox({
             <span>/</span>
             <button
               type="button"
-              onClick={() => setRegion("US")}
+              onClick={() => chooseRegion("US")}
               className={`cursor-pointer rounded-full px-1.5 py-0.5 transition ${
                 region === "US" ? "bg-[#0284c7] font-extrabold text-white" : "hover:text-sky-700"
               }`}
@@ -144,7 +205,7 @@ export default function AmazonAffiliateBox({
           <div className="inline-flex items-center gap-1 rounded-full border border-[var(--line)] bg-white px-2 py-0.5 text-[10px] font-bold text-[#475569]">
             <button
               type="button"
-              onClick={() => setRegion("ES")}
+              onClick={() => chooseRegion("ES")}
               className={`cursor-pointer ${region === "ES" ? "font-extrabold text-[#0284c7] underline" : ""}`}
             >
               🇪🇸 ES
@@ -152,7 +213,7 @@ export default function AmazonAffiliateBox({
             <span>·</span>
             <button
               type="button"
-              onClick={() => setRegion("US")}
+              onClick={() => chooseRegion("US")}
               className={`cursor-pointer ${region === "US" ? "font-extrabold text-[#0284c7] underline" : ""}`}
             >
               🇺🇸 US
@@ -202,7 +263,7 @@ export default function AmazonAffiliateBox({
           <span>Tienda Amazon:</span>
           <button
             type="button"
-            onClick={() => setRegion("ES")}
+            onClick={() => chooseRegion("ES")}
             className={`cursor-pointer rounded-full px-2.5 py-0.5 transition ${
               region === "ES" ? "bg-[#0284c7] text-white" : "hover:text-[#0284c7]"
             }`}
@@ -211,7 +272,7 @@ export default function AmazonAffiliateBox({
           </button>
           <button
             type="button"
-            onClick={() => setRegion("US")}
+            onClick={() => chooseRegion("US")}
             className={`cursor-pointer rounded-full px-2.5 py-0.5 transition ${
               region === "US" ? "bg-[#0284c7] text-white" : "hover:text-[#0284c7]"
             }`}

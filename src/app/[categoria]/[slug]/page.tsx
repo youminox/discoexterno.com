@@ -36,23 +36,59 @@ export async function generateMetadata({
 
   const published = isArticlePublished(article);
   const canonical = `${SITE_URL}${article.path}`;
+  const rawTitle = (article.seoTitle || article.title).trim();
+  const fullTitle =
+    rawTitle.length <= 43
+      ? `${rawTitle} | ${SITE_NAME}`
+      : rawTitle.length <= 47
+        ? `${rawTitle} | DiscoExterno`
+        : rawTitle;
+  const ogImage = article.image
+    ? {
+        url: `${SITE_URL}${article.image.src}`,
+        width: 1200,
+        height: 675,
+        alt: article.image.alt || rawTitle,
+      }
+    : {
+        url: `${SITE_URL}/img/og-default.webp`,
+        width: 1200,
+        height: 675,
+        alt: rawTitle,
+      };
 
   return {
-    title: article.seoTitle || article.title,
+    title: { absolute: fullTitle },
     description: article.metaDescription,
     alternates: { canonical },
-    robots: published ? { index: true, follow: true } : { index: false, follow: true },
+    robots: published
+      ? {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+            "max-video-preview": -1,
+          },
+        }
+      : { index: false, follow: true },
     openGraph: {
       type: "article",
       url: canonical,
-      title: article.seoTitle || article.title,
+      title: rawTitle,
       description: article.metaDescription,
       siteName: SITE_NAME,
       publishedTime: article.datePublished,
       modifiedTime: article.dateModified,
-      ...(article.image
-        ? { images: [{ url: `${SITE_URL}${article.image.src}`, width: 1200, height: 675, alt: article.image.alt }] }
-        : {}),
+      images: [ogImage],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: rawTitle,
+      description: article.metaDescription,
+      images: [ogImage.url],
     },
   };
 }

@@ -53,6 +53,9 @@ export function detectUserAmazonRegion(): AmazonStoreRegion {
   try {
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
     const lang = (navigator.language || "").toLowerCase();
+    if (tz.startsWith("America/")) {
+      return "US";
+    }
     if (
       tz === "Europe/Madrid" ||
       tz === "Atlantic/Canary" ||
@@ -66,6 +69,27 @@ export function detectUserAmazonRegion(): AmazonStoreRegion {
   } catch {
     return "ES";
   }
+}
+
+export function getStoredOrDetectedAmazonRegion(): AmazonStoreRegion {
+  if (typeof window === "undefined") return "ES";
+  try {
+    const saved = window.localStorage.getItem("de_amz_region");
+    if (saved === "ES" || saved === "US") return saved;
+  } catch {
+    // ignore storage errors
+  }
+  return detectUserAmazonRegion();
+}
+
+export function setStoredAmazonRegion(region: AmazonStoreRegion): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem("de_amz_region", region);
+  } catch {
+    // ignore storage errors
+  }
+  window.dispatchEvent(new CustomEvent("de-amz-region", { detail: region }));
 }
 
 export const DEFAULT_STORAGE_CATALOG: Record<string, AmazonProductRecommendation> = {

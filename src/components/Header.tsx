@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import SearchModal from "@/components/SearchModal";
 
 const NAV_LINKS = [
   { href: "/ssd-externos/", label: "SSD Externos" },
@@ -43,6 +44,19 @@ export default function Header() {
         <div className="flex items-center gap-2">
           <button
             type="button"
+            aria-label="Buscar guías y comparativas"
+            onClick={() => window.dispatchEvent(new Event("de-open-search"))}
+            className="inline-flex h-10 cursor-pointer items-center gap-1.5 rounded-full border border-[var(--line)] bg-[#f8fafc] px-3 text-xs font-bold text-[#334155] transition hover:border-[#0284c7] hover:bg-[#f0f7ff] hover:text-[#0284c7]"
+          >
+            <span aria-hidden>🔍</span>
+            <span className="hidden sm:inline">Buscar</span>
+            <kbd className="hidden rounded bg-white px-1.5 py-0.5 text-[10px] font-bold text-slate-400 ring-1 ring-slate-200 md:inline">
+              ⌘K
+            </kbd>
+          </button>
+
+          <button
+            type="button"
             onClick={() => window.dispatchEvent(new Event("de-open-chat"))}
             className="hidden cursor-pointer items-center gap-1.5 rounded-full bg-[#0b1220] px-4 py-2 font-display text-xs font-bold text-white transition hover:bg-[#0284c7] sm:inline-flex"
           >
@@ -78,6 +92,7 @@ export default function Header() {
           </nav>
         </div>
       )}
+      <SearchModal />
     </header>
   );
 }
