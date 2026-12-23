@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_NAME } from "@/lib/site";
+import { LEGAL_EMAIL, LEGAL_LOCATION, SITE_NAME } from "@/lib/site";
 
 const SILO_LINKS = [
   { href: "/ssd-externos/", label: "SSD Externos Portátiles" },
@@ -21,6 +21,7 @@ const FLAGSHIP_LINKS = [
 ];
 
 const LEGAL_LINKS = [
+  { href: "/carlos-eden-lingan-borja/", label: "Titularidad (Charlie Lingan)" },
   { href: "/sobre-nosotros/", label: "Sobre Nosotros y Metodología" },
   { href: "/aviso-afiliados-amazon/", label: "Aviso de Afiliados de Amazon" },
   { href: "/aviso-legal/", label: "Aviso Legal" },
@@ -100,11 +101,31 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-slate-800/80 py-6">
-        <div className="wrap flex flex-col justify-between gap-2 text-xs text-slate-500 sm:flex-row">
-          <p>
-            © {new Date().getFullYear()} {SITE_NAME} — Titularidad de {LEGAL_OWNER}, domiciliado en {LEGAL_LOCATION}.
+        <div className="wrap flex flex-col justify-between gap-2 text-xs text-slate-400 sm:flex-row sm:items-center">
+          <div className="space-y-1">
+            <p className="text-slate-200">
+              Esta web es Propiedad de{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-bold text-[#38bdf8] underline decoration-[#38bdf8]/40 underline-offset-4 hover:text-white"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
+            </p>
+            <p className="text-slate-500">
+              © {new Date().getFullYear()} {SITE_NAME} · {LEGAL_LOCATION}
+            </p>
+          </div>
+          <p className="text-slate-400">
+            Contacto editorial y legal:{" "}
+            <a
+              href="mailto:info@charlielingan.com"
+              className="text-[#38bdf8] hover:underline"
+            >
+              {LEGAL_EMAIL}
+            </a>
           </p>
-          <p>Contacto editorial y legal: {LEGAL_EMAIL}</p>
         </div>
       </div>
     </footer>

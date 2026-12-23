@@ -26,6 +26,7 @@ export async function GET(
         urls.push({ loc: `${SITE_URL}/${c.slug}/pagina/${p}/`, lastmod: today, priority: "0.5" });
       }
     }
+    urls.push({ loc: `${SITE_URL}/carlos-eden-lingan-borja/`, lastmod: today, priority: "0.7" });
     for (const legal of [
       "/sobre-nosotros/",
       "/aviso-afiliados-amazon/",

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Outfit } from "next/font/google";
 import "./globals.css";
-import { ADSENSE_CLIENT, LEGAL_EMAIL, LEGAL_OWNER, SITE_LANG, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+import { ADSENSE_CLIENT, LEGAL_EMAIL, SITE_LANG, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 import ChatWidgetLoader from "@/components/ChatWidgetLoader";
 import AdBlockingRecovery from "@/components/AdBlockingRecovery";
 
@@ -9,14 +9,12 @@ const OG_DEFAULT_IMAGE = `${SITE_URL}/img/og-default.webp`;
 
 const outfit = Outfit({
   subsets: ["latin"],
-  weight: ["600", "700", "800"],
   variable: "--font-outfit",
   display: "swap",
 });
 
 const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
   variable: "--font-inter",
   display: "swap",
 });
@@ -86,8 +84,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       {
         "@type": "Person",
         "@id": `${SITE_URL}/#author`,
-        name: LEGAL_OWNER,
-        url: `${SITE_URL}/sobre-nosotros/`,
+        name: "Carlos Eden Lingan Borja",
+        alternateName: "Charlie Lingan",
+        email: LEGAL_EMAIL,
+        url: `${SITE_URL}/carlos-eden-lingan-borja/`,
+        sameAs: ["https://charlielingan.com"],
       },
     ],
   };
