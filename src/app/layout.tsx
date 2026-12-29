@@ -4,6 +4,7 @@ import "./globals.css";
 import { ADSENSE_CLIENT, LEGAL_EMAIL, SITE_LANG, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 import ChatWidgetLoader from "@/components/ChatWidgetLoader";
 import AdBlockingRecovery from "@/components/AdBlockingRecovery";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const OG_DEFAULT_IMAGE = `${SITE_URL}/img/og-default.webp`;
 
@@ -110,6 +111,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <ChatWidgetLoader />
         <AdBlockingRecovery />
+              <AmazonClickTracker />
       </body>
     </html>
   );
