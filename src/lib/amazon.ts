@@ -108,6 +108,21 @@ export const DEFAULT_STORAGE_CATALOG: Record<string, AmazonProductRecommendation
     queryUS: "Samsung T7 Shield 2TB Portable SSD USB 3.2 Gen 2 IP65",
     ctaLabel: "Ver precio en Amazon",
   },
+  SANDISK_EXTREME_V2: {
+    id: "sandisk-extreme-v2",
+    badge: "⚡ Todoterreno USB-C 1050 MB/s",
+    title: "SanDisk Extreme Portable SSD 2 TB — USB 3.2 Gen 2 IP65",
+    subtitle: "Carcasa compacta con mosquetón integrado, cifrado por hardware AES-256 y velocidades de hasta 1.050 MB/s.",
+    features: [
+      "Hasta 1.050 MB/s de lectura y 1.000 MB/s de escritura NVMe",
+      "Certificación IP65 contra agua/polvo y caídas de hasta 3 metros",
+      "Ideal para Mac, Windows, PS5 y edición en exteriores",
+    ],
+    categoryType: "ssd",
+    queryES: "SanDisk Extreme SSD portatil 2TB USB-C IP65",
+    queryUS: "SanDisk 2TB Extreme Portable SSD USB-C IP65",
+    ctaLabel: "Ver precio en Amazon",
+  },
   CRUCIAL_X9_PRO: {
     id: "crucial-x9-pro",
     badge: "🎬 Favorito Mac y Creadores",

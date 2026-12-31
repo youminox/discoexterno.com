@@ -8,6 +8,8 @@ import ArticleCard from "@/components/ArticleCard";
 import Hero from "@/components/home/Hero";
 import StorageCalculator from "@/components/home/StorageCalculator";
 import InterfaceSlider from "@/components/home/InterfaceSlider";
+import AmazonAffiliateBox, { type AffiliateCardItem } from "@/components/AmazonAffiliateBox";
+import { DEFAULT_STORAGE_CATALOG } from "@/lib/amazon";
 import {
   getCategories,
   getFeaturedVisualArticles,
@@ -51,6 +53,57 @@ export default function HomePage() {
   const featuredVisual = getFeaturedVisualArticles(20);
   const recent = getHomeRecentArticles(9);
   const catNameBySlug = new Map(categories.map((c) => [c.slug, c.short]));
+
+  const homeStarDrives: AffiliateCardItem[] = [
+    {
+      name: DEFAULT_STORAGE_CATALOG.SAMSUNG_T7_SHIELD.title,
+      badge: DEFAULT_STORAGE_CATALOG.SAMSUNG_T7_SHIELD.badge,
+      queryES: DEFAULT_STORAGE_CATALOG.SAMSUNG_T7_SHIELD.queryES,
+      queryUS: DEFAULT_STORAGE_CATALOG.SAMSUNG_T7_SHIELD.queryUS,
+      summary: DEFAULT_STORAGE_CATALOG.SAMSUNG_T7_SHIELD.subtitle,
+      specs: {
+        Velocidad: "Hasta 1.050 MB/s",
+        Interfaz: "USB 3.2 Gen 2 (USB-C)",
+        Protección: "IP65 + caídas 3 m",
+        Uso: "PC, Mac, PS5, iPhone Pro",
+      },
+      pros: DEFAULT_STORAGE_CATALOG.SAMSUNG_T7_SHIELD.features,
+      idealFor: "Copias grandes sostenidas, edición 4K y máxima durabilidad portátil",
+      ctaLabel: DEFAULT_STORAGE_CATALOG.SAMSUNG_T7_SHIELD.ctaLabel,
+    },
+    {
+      name: DEFAULT_STORAGE_CATALOG.SANDISK_EXTREME_V2.title,
+      badge: DEFAULT_STORAGE_CATALOG.SANDISK_EXTREME_V2.badge,
+      queryES: DEFAULT_STORAGE_CATALOG.SANDISK_EXTREME_V2.queryES,
+      queryUS: DEFAULT_STORAGE_CATALOG.SANDISK_EXTREME_V2.queryUS,
+      summary: DEFAULT_STORAGE_CATALOG.SANDISK_EXTREME_V2.subtitle,
+      specs: {
+        Velocidad: "Hasta 1.050 MB/s",
+        Interfaz: "USB 3.2 Gen 2 (10 Gbps)",
+        Protección: "IP65 + mosquetón",
+        Seguridad: "Cifrado AES-256",
+      },
+      pros: DEFAULT_STORAGE_CATALOG.SANDISK_EXTREME_V2.features,
+      idealFor: "Viajes, fotógrafos, MacBook y archivo rápido en PS5/Xbox",
+      ctaLabel: DEFAULT_STORAGE_CATALOG.SANDISK_EXTREME_V2.ctaLabel,
+    },
+    {
+      name: DEFAULT_STORAGE_CATALOG.WD_ELEMENTS_4TB.title,
+      badge: DEFAULT_STORAGE_CATALOG.WD_ELEMENTS_4TB.badge,
+      queryES: DEFAULT_STORAGE_CATALOG.WD_ELEMENTS_4TB.queryES,
+      queryUS: DEFAULT_STORAGE_CATALOG.WD_ELEMENTS_4TB.queryUS,
+      summary: DEFAULT_STORAGE_CATALOG.WD_ELEMENTS_4TB.subtitle,
+      specs: {
+        Capacidad: "4 TB (~3,63 TiB útiles)",
+        Interfaz: "USB 3.2 Gen 1 (5 Gbps)",
+        Formato: "2,5″ sin enchufe",
+        Uso: "Backups y bibliotecas",
+      },
+      pros: DEFAULT_STORAGE_CATALOG.WD_ELEMENTS_4TB.features,
+      idealFor: "Guardar miles de fotos, vídeos y copias de seguridad económicas",
+      ctaLabel: DEFAULT_STORAGE_CATALOG.WD_ELEMENTS_4TB.ctaLabel,
+    },
+  ];
 
   return (
     <>
@@ -114,6 +167,16 @@ export default function HomePage() {
 
         {/* Interactive Storage & Format Calculator */}
         <StorageCalculator />
+
+        {/* Star External SSD & HDD Amazon Showcase (Creators API ES live prices, photos & variations) */}
+        <div className="wrap py-6">
+          <AmazonAffiliateBox
+            variant="showcase"
+            sectionTitle="Top 3 Discos Externos SSD y HDD Estrella en Amazon"
+            sectionSubtitle="Modelos de referencia verificados por velocidad sostenida, compatibilidad real con PC, Mac y PS5 y mejor relación coste/terabyte."
+            products={homeStarDrives}
+          />
+        </div>
 
         {/* 7 Semantic Silos Explorer */}
         <section className="py-16">
