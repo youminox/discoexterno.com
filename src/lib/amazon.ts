@@ -47,34 +47,20 @@ export function buildAmazonUrl(
  * Defaults to "ES" during SSR since Spain is #1 in GSC clicks and AdSense volume.
  */
 export function detectUserAmazonRegion(): AmazonStoreRegion {
-  if (typeof window === "undefined") {
-    return "ES";
-  }
+  if (typeof window === "undefined") return "ES";
   try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (tz.startsWith("America/")) {
-      return "US";
-    }
-    if (
-      tz === "Europe/Madrid" ||
-      tz === "Atlantic/Canary" ||
-      tz === "Europe/Ceuta" ||
-      tz.startsWith("Europe/") ||
-      lang === "es-es"
-    ) {
-      return "ES";
-    }
-    return "US";
+    const saved = window.localStorage.getItem("de_amz_region_v2");
+    if (saved === "ES" || saved === "US") return saved;
   } catch {
-    return "ES";
+    // ignore storage errors
   }
+  return "ES";
 }
 
 export function getStoredOrDetectedAmazonRegion(): AmazonStoreRegion {
   if (typeof window === "undefined") return "ES";
   try {
-    const saved = window.localStorage.getItem("de_amz_region");
+    const saved = window.localStorage.getItem("de_amz_region_v2");
     if (saved === "ES" || saved === "US") return saved;
   } catch {
     // ignore storage errors
@@ -85,7 +71,7 @@ export function getStoredOrDetectedAmazonRegion(): AmazonStoreRegion {
 export function setStoredAmazonRegion(region: AmazonStoreRegion): void {
   if (typeof window === "undefined") return;
   try {
-    window.localStorage.setItem("de_amz_region", region);
+    window.localStorage.setItem("de_amz_region_v2", region);
   } catch {
     // ignore storage errors
   }
